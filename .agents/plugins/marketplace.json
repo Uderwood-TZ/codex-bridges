@@ -1,0 +1,148 @@
+{
+  "name": "codex-bridges",
+  "interface": {
+    "displayName": "Codex Bridges"
+  },
+  "plugins": [
+    {
+      "name": "gemini-desktop-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/gemini-desktop-bridge.git",
+        "path": "./plugins/gemini-desktop-bridge",
+        "ref": "v1.4.4"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "opencode",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/opencode-bridge.git",
+        "path": "./plugins/opencode",
+        "ref": "v1.0.2"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "deepseek-web",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/deepseek-web-bridge.git",
+        "path": "./plugins/deepseek-web",
+        "ref": "v1.0.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "openai-personal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/openai-personal-bridge.git",
+        "path": "./plugins/openai-personal",
+        "ref": "v0.1.5"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "antigravity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/antigravity-bridge.git",
+        "path": "./plugins/antigravity",
+        "ref": "v1.0.2"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "grok",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/grok-web-bridge.git",
+        "path": "./plugins/grok",
+        "ref": "v0.1.1"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "qianwen-quick",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/qianwen-desktop-bridge.git",
+        "path": "./plugins/qianwen-quick",
+        "ref": "v1.0.1"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "qianwen-go",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/qianwen-desktop-bridge.git",
+        "path": "./plugins/qianwen-go",
+        "ref": "v1.0.1"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kimi",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/kimi-web-bridge.git",
+        "path": "./plugins/kimi",
+        "ref": "v1.0.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "capy",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/capy-desktop-bridge.git",
+        "path": "./plugins/capy",
+        "ref": "v0.1.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

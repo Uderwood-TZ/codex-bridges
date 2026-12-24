@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.1.0
+
+### Shared marketplace for Windows
+
+- Register one community marketplace with `codex plugin marketplace add Uderwood-TZ/codex-bridges`. Run `codex plugin list --available --marketplace codex-bridges` to see the ten choices. Install only the plugins you want, for example `codex plugin add opencode@codex-bridges`.
+- The [manifest](https://github.com/Uderwood-TZ/codex-bridges/blob/v1.1.0/.agents/plugins/marketplace.json) points to tagged plugin folders in nine upstream repositories. Qianwen Quick and Qianwen Go! remain separate entries. Each project keeps its own code and release history.
+- Both the [English catalog](https://uderwood-tz.github.io/codex-bridges/#marketplace) and the [Chinese catalog](https://uderwood-tz.github.io/codex-bridges/zh/#marketplace) let you switch the setup commands after adding the shared marketplace. The standalone instructions remain available. The switch only changes the commands shown on the page.
+- Existing installations can stay as they are. Avoid installing the same bridge twice. Plugin-specific settings for new shared installs use `@codex-bridges`. Web sign-in, API keys and provider permissions are still configured separately.
+- [Watch the 26-second guide](https://uderwood-tz.github.io/codex-bridges/zh/demo/) or [download the silent 1080p MP4](https://uderwood-tz.github.io/codex-bridges/zh/demo/codex-bridges-zh.mp4). The Chinese walkthrough uses the catalog and a formatted summary of the CLI results to show how to choose OpenCode.
+
+### Checks
+
+Codex CLI listed ten unique entries from the manifest in a temporary configuration override. All nine remote release tags matched the checked source revisions. Tested both languages at seven viewport widths, five filters, both sets of setup commands and the copy buttons. The test did not install plugins or call provider accounts.
+
+### 中文更新
+
+新增统一插件市场。一次添加即可查看 10 个插件，已有独立版无需重装。中英文目录支持切换安装方式，网页版保留登录步骤。新增 [26 秒中文演示](https://uderwood-tz.github.io/codex-bridges/zh/demo/)，以 OpenCode 为例说明如何添加市场、查找插件和复制安装命令。
+
 ## 1.0.0
 
 - Published a bilingual directory of nine Windows projects with ten Codex plugin mentions.

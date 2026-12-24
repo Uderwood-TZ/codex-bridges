@@ -126,3 +126,34 @@ code { font: 14px/1.6 Consolas,monospace; }
   .filters button { padding-inline: 5px; }
   .card h2 { font-size: 18px; }
 }
+
+.market { margin: 0 0 22px; padding: 14px 20px; border: 1px solid #ccd7f9; background: #f1f5ff; border-radius: 14px; scroll-margin-top: 14px; }
+.market summary { color: var(--blue); cursor: pointer; }
+.market summary span { margin-left: 12px; font-size: 14px; color: var(--muted); }
+.market .command { margin: 14px 0 10px; }
+.market label { font-size: 15px; font-weight: 600; cursor: pointer; }
+.market input { accent-color: var(--blue); margin: 0 6px 0 0; vertical-align: middle; width: 17px; height: 17px; }
+.market .feedback { font-size: 14px; color: #126442; }
+.market p { margin-top: 5px; font-size: 14px; color: var(--muted); }
+.market.selected { border-color: #68bc9f; background: #eafbf4; }
+.market.selected summary { color: #126442; }
+@media (max-width: 735px) {
+  .market { padding: 13px 14px; margin-bottom: 15px; }
+  .market summary span { display: block; margin: 3px 0 0; }
+  .market code { font-size: 13px; }
+}
+
+.play { display: inline-flex; align-items: center; color: var(--blue); font-size: 15px; font-weight: 650; gap: 8px; margin-top: 14px; }
+.play span { font-size: 12px; }
+.watch { max-width: 888px; margin: 42px auto 60px; }
+.watch .stamp { color: var(--blue); font-size: 15px; font-weight: 650; letter-spacing: 1px; }
+.watch h1 { font-size: clamp(27px,4.6vw,47px); line-height: 1.25; margin: 12px 0 27px; }
+.watch video { width: 100%; height: auto; aspect-ratio: 16/9; display: block; border-radius: 16px; background: #0e1835; box-shadow: 0 9px 24px #193a6b16; }
+.actions { display: flex; flex-wrap: wrap; margin: 21px 0 36px; align-items: center; gap: 14px 24px; font-size: 15px; }
+.watch a, .watch button { color: var(--blue); font-weight: 600; padding: 0; }
+.actions .primary { padding: 11px 18px; color: white; background: var(--blue); border-radius: 10px; }
+.actions [role=status] { color: #126442; }
+.watch p, .watch li { line-height: 1.85; color: var(--muted); }
+.watch p { margin: 15px 0; }
+.watch ol { padding-left: 22px; }
+.watch .command pre { margin: 0; }
