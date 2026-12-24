@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Codex Bridges · 10 个 Windows 版 Codex 开源插件</title>
+  <meta name="description" content="在 Codex 中调用 Gemini、OpenCode、DeepSeek、OpenAI、Antigravity、Grok、千问、Kimi 和 Capy。对比 9 个开源项目，复制安装命令。">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/zh/">
+  <link rel="alternate" hreflang="en" href="https://uderwood-tz.github.io/codex-bridges/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://uderwood-tz.github.io/codex-bridges/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://uderwood-tz.github.io/codex-bridges/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Codex Bridges · 10 个 Windows 版 Codex 开源插件">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/zh/">
+  <meta property="og:description" content="在 Codex 中调用 Gemini、OpenCode、DeepSeek、OpenAI、Antigravity、Grok、千问、Kimi 和 Capy。对比 9 个开源项目，复制安装命令。">
+  <meta property="og:image" content="https://uderwood-tz.github.io/codex-bridges/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../catalog.js"></script>
+</head>
+<body>
+  <div class="bar">
+    <nav class="wrap" aria-label="站点导航">
+      <a class="brand" href="./"><img src="../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+      <a class="lang" href="../" lang="en">English</a>
+      <a class="repo" href="https://github.com/Uderwood-TZ/codex-bridges">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+    </nav>
+  </div>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="art" src="../assets/wave.svg" alt="">
+        <div class="intro">
+          <h1>在 Codex 里<br><em>调用你的 AI 工具</em></h1>
+          <p>这里有 9 个开源项目、10 个 Windows 插件。选好工具，复制安装命令，就能在对话中用 <b>@</b> 调用。</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap catalog" aria-label="插件目录">
+      <div class="toolbar" hidden>
+        <div class="filters" role="group" aria-label="接入方式"><button type="button" data-filter="all" aria-pressed="true">全部项目</button><button type="button" data-filter="desktop" aria-pressed="false">桌面版</button><button type="button" data-filter="web" aria-pressed="false">网页版</button><button type="button" data-filter="cli" aria-pressed="false">CLI</button><button type="button" data-filter="api" aria-pressed="false">API</button></div>
+        <span class="count" role="status"></span>
+      </div>
+      <div class="grid">
+      <article class="card" data-group="desktop" id="gemini-desktop-bridge">
+        <header>
+          <img src="../assets/gemini-desktop-bridge.svg" width="52" height="52" alt="">
+          <h2>Gemini Desktop</h2>
+          <span class="kind">桌面版</span>
+        </header>
+        <p>在独立桌面与 Gemini 对话或提交长任务，之后按任务号取回结果。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/gemini-desktop-bridge#quick-start" data-for="gemini-desktop-bridge" aria-label="安装 Gemini Desktop">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/gemini-desktop-bridge" aria-label="Gemini Desktop GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-gemini-desktop-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-gemini-desktop-bridge">Gemini Desktop</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>需要 PowerShell 7 和 Windows 版 Gemini。登录后完全退出普通桌面的 Gemini。首次使用 Task 时，请阅读并确认官方提示。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/gemini-desktop-bridge
+codex plugin add gemini-desktop-bridge@gemini-desktop-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@Gemini Desktop Bridge</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/gemini-desktop-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="cli" id="opencode-bridge">
+        <header>
+          <img src="../assets/opencode-bridge.svg" width="52" height="52" alt="">
+          <h2>OpenCode</h2>
+          <span class="kind">CLI</span>
+        </header>
+        <p>按任务选择模型和推理强度。每个 MCP 实例最多并行运行四项任务，也可以续接旧会话。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/opencode-bridge#quick-start" data-for="opencode-bridge" aria-label="安装 OpenCode">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/opencode-bridge" aria-label="OpenCode GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-opencode-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-opencode-bridge">OpenCode</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>需要支持 ACP 的 OpenCode CLI 或桌面版。先配置一个可用的模型，用 list_models 查看工作区的模型和推理档位。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/opencode-bridge
+codex plugin add opencode@opencode-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@OpenCode</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/opencode-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="web" id="deepseek-web-bridge">
+        <header>
+          <img src="../assets/deepseek-web-bridge.svg" width="52" height="52" alt="">
+          <h2>DeepSeek</h2>
+          <span class="kind">网页版</span>
+        </header>
+        <p>默认开启深度思考和智能搜索。每次研究的回答和可用来源链接都会保存在任务目录。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/deepseek-web-bridge#quick-start" data-for="deepseek-web-bridge" aria-label="安装 DeepSeek">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/deepseek-web-bridge" aria-label="DeepSeek GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-deepseek-web-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-deepseek-web-bridge">DeepSeek</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>需要 Chrome 和 DeepSeek 账号。发送问题前会核对深度思考和智能搜索的开关状态。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/deepseek-web-bridge.git
+Set-Location deepseek-web-bridge
+codex plugin marketplace add .
+codex plugin add deepseek-web@deepseek-web-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>登录专用浏览器</h3>
+            <div class="command">
+              <pre><code>python authorize.py start</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <p>在专用窗口完成登录，再执行下一条命令，让浏览器回到后台。</p>
+            <div class="command">
+              <pre><code>python authorize.py finish</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@DeepSeek</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/deepseek-web-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="api" id="openai-personal-bridge">
+        <header>
+          <img src="../assets/openai-personal-bridge.svg" width="52" height="52" alt="">
+          <h2>OpenAI Personal</h2>
+          <span class="kind">API</span>
+        </header>
+        <p>通过自己的项目密钥调用 Responses API，按请求设置模型和推理强度。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/openai-personal-bridge#quick-start" data-for="openai-personal-bridge" aria-label="安装 OpenAI Personal">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/openai-personal-bridge" aria-label="OpenAI Personal GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-openai-personal-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-openai-personal-bridge">OpenAI Personal</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>生成回答会使用项目的 API 额度。可用下方命令把密钥保存在本机凭据管理器，也可以设置环境变量 OPENAI_PERSONAL_API_KEY。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/openai-personal-bridge.git
+Set-Location openai-personal-bridge
+codex plugin marketplace add .
+codex plugin add openai-personal@openai-personal-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>在本机保存项目密钥</h3>
+            <div class="command">
+              <pre><code>.\connect.cmd</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@OpenAI Personal</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/openai-personal-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="cli" id="antigravity-bridge">
+        <header>
+          <img src="../assets/antigravity-bridge.svg" width="52" height="52" alt="">
+          <h2>Antigravity</h2>
+          <span class="kind">CLI</span>
+        </header>
+        <p>让 Antigravity CLI 独立审查本地代码，在 plan 模式下排查错误并提出修改建议。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/antigravity-bridge#quick-start" data-for="antigravity-bridge" aria-label="安装 Antigravity">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/antigravity-bridge" aria-label="Antigravity GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-antigravity-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-antigravity-bridge">Antigravity</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>请先安装并登录官方 Antigravity CLI。代理在自己的沙箱中运行，遇到交互式权限请求会取消并报告。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/antigravity-bridge
+codex plugin add antigravity@antigravity-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@Antigravity</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/antigravity-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="web" id="grok-web-bridge">
+        <header>
+          <img src="../assets/grok-web-bridge.svg" width="52" height="52" alt="">
+          <h2>Grok</h2>
+          <span class="kind">网页版</span>
+        </header>
+        <p>在独立的浏览器里使用 Build 模式，取回回答和对应的 Grok 会话链接。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/grok-web-bridge#quick-start" data-for="grok-web-bridge" aria-label="安装 Grok">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/grok-web-bridge" aria-label="Grok GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-grok-web-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-grok-web-bridge">Grok</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>需要 Chrome 和可用 Build 模式的 Grok 账号。每次请求都会开启新对话并核对模式。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/grok-web-bridge.git
+Set-Location grok-web-bridge
+codex plugin marketplace add .
+codex plugin add grok@grok-web-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>登录专用浏览器</h3>
+            <div class="command">
+              <pre><code>python authorize.py start</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <p>在专用窗口完成登录，再执行下一条命令，让浏览器回到后台。</p>
+            <div class="command">
+              <pre><code>python authorize.py finish</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@Grok</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/grok-web-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="desktop" id="qianwen-desktop-bridge">
+        <header>
+          <img src="../assets/qianwen-desktop-bridge.svg" width="52" height="52" alt="">
+          <h2>千问 Qianwen</h2>
+          <span class="kind">桌面版</span>
+        </header>
+        <p>千问快速默认开启思考研究。千问 Go! 默认使用标准模式，在本地电脑执行任务。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge#quick-start" data-for="qianwen-desktop-bridge" aria-label="安装 千问 Qianwen">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge" aria-label="千问 Qianwen GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-qianwen-desktop-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-qianwen-desktop-bridge">千问 Qianwen</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>登录 Windows 版千问后完全退出普通窗口。两个插件共用队列，Go! 能在授权范围内读写本地文件。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/qianwen-desktop-bridge
+codex plugin add qianwen-quick@qianwen-desktop-bridge
+codex plugin add qianwen-go@qianwen-desktop-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@千问快速</code> / <code>@千问Go!</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="web" id="kimi-web-bridge">
+        <header>
+          <img src="../assets/kimi-web-bridge.svg" width="52" height="52" alt="">
+          <h2>Kimi</h2>
+          <span class="kind">网页版</span>
+        </header>
+        <p>自动选择常规模型并使用标准推理。每次审阅都开启新会话，回答保存为 Markdown。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/kimi-web-bridge#quick-start" data-for="kimi-web-bridge" aria-label="安装 Kimi">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/kimi-web-bridge" aria-label="Kimi GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-kimi-web-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-kimi-web-bridge">Kimi</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>需要 Chrome 和 Kimi 账号。插件会在可用的 Auto、Fast 或 Flash 中选择模型并核对推理档位。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/kimi-web-bridge.git
+Set-Location kimi-web-bridge
+codex plugin marketplace add .
+codex plugin add kimi@kimi-web-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>登录专用浏览器</h3>
+            <div class="command">
+              <pre><code>python authorize.py start</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <p>在专用窗口完成登录，再执行下一条命令，让浏览器回到后台。</p>
+            <div class="command">
+              <pre><code>python authorize.py finish</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@Kimi</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/kimi-web-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="desktop" id="capy-desktop-bridge">
+        <header>
+          <img src="../assets/capy-desktop-bridge.svg" width="52" height="52" alt="">
+          <h2>Capy</h2>
+          <span class="kind">实验版</span>
+        </header>
+        <p>提交前检查带广告的 DeepSeek 免费线路。实测仅覆盖线路被拒绝的情况。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/capy-desktop-bridge#quick-start" data-for="capy-desktop-bridge" aria-label="安装 Capy">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/capy-desktop-bridge" aria-label="Capy GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-capy-desktop-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-capy-desktop-bridge">Capy</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>先登录并完全退出 Capy 桌面版。要求 DeepSeek V4.1 Flash 1214、Max 和 Ultrafast。尚未验证符合条件的账号能否完成推理。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/capy-desktop-bridge.git
+Set-Location capy-desktop-bridge
+codex plugin marketplace add .
+codex plugin add capy@capy-desktop-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@Capy</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/capy-desktop-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <span>这些项目由社区独立维护。各服务的账号权限和用量规则分别适用。</span>
+    <a href="https://github.com/Uderwood-TZ/codex-bridges/issues/new">反馈问题 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </footer>
+</body>
+</html>

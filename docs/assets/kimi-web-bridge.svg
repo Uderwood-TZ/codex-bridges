@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2=".64">
+      <stop stop-color="#8084ff"/><stop offset=".51" stop-color="#f7b8ff"/><stop offset="1" stop-color="#8084ff"/>
+    </linearGradient>
+    <radialGradient id="spark">
+      <stop stop-color="#f7b8ff" stop-opacity=".9"/><stop offset="1" stop-color="#f7b8ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="frame"><rect width="360" height="360" rx="88"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="360" height="360" fill="#3a2866"/>
+    <g transform="translate(180 180) scale(0.88)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse rx="104" ry="43" transform="translate(74 0) rotate(48)" stroke="url(#line)" opacity="0.78" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(73.28 6.68) rotate(56.42)" stroke="url(#line)" opacity="0.8" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(71.13 13.23) rotate(64.72)" stroke="url(#line)" opacity="0.81" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(67.6 19.52) rotate(72.8)" stroke="url(#line)" opacity="0.82" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(62.76 25.44) rotate(80.63)" stroke="url(#line)" opacity="0.82" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(56.69 30.85) rotate(88.27)" stroke="url(#line)" opacity="0.82" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(49.52 35.67) rotate(95.83)" stroke="url(#line)" opacity="0.81" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(41.38 39.79) rotate(103.44)" stroke="url(#line)" opacity="0.8" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(32.44 43.14) rotate(111.22)" stroke="url(#line)" opacity="0.78" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(22.87 45.65) rotate(119.24)" stroke="url(#line)" opacity="0.76" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(12.85 47.27) rotate(127.49)" stroke="url(#line)" opacity="0.73" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(2.58 47.97) rotate(135.89)" stroke="url(#line)" opacity="0.7" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-7.74 47.74) rotate(144.33)" stroke="url(#line)" opacity="0.67" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-17.9 46.57) rotate(152.66)" stroke="url(#line)" opacity="0.64" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-27.72 44.5) rotate(160.8)" stroke="url(#line)" opacity="0.6" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-37 41.57) rotate(168.69)" stroke="url(#line)" opacity="0.56" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-45.56 37.82) rotate(176.38)" stroke="url(#line)" opacity="0.53" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-53.23 33.34) rotate(183.94)" stroke="url(#line)" opacity="0.49" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-59.87 28.21) rotate(191.53)" stroke="url(#line)" opacity="0.45" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-65.34 22.53) rotate(199.26)" stroke="url(#line)" opacity="0.42" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-69.54 16.42) rotate(207.21)" stroke="url(#line)" opacity="0.39" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-72.38 9.98) rotate(215.41)" stroke="url(#line)" opacity="0.36" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-73.82 3.35) rotate(223.78)" stroke="url(#line)" opacity="0.33" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-73.82 -3.35) rotate(232.22)" stroke="url(#line)" opacity="0.31" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-72.38 -9.98) rotate(240.59)" stroke="url(#line)" opacity="0.3" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-69.54 -16.42) rotate(248.79)" stroke="url(#line)" opacity="0.29" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-65.34 -22.53) rotate(256.74)" stroke="url(#line)" opacity="0.28" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-59.87 -28.21) rotate(264.47)" stroke="url(#line)" opacity="0.28" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-53.23 -33.34) rotate(272.06)" stroke="url(#line)" opacity="0.29" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-45.56 -37.82) rotate(279.62)" stroke="url(#line)" opacity="0.3" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-37 -41.57) rotate(287.31)" stroke="url(#line)" opacity="0.31" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-27.72 -44.5) rotate(295.2)" stroke="url(#line)" opacity="0.33" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-17.9 -46.57) rotate(303.34)" stroke="url(#line)" opacity="0.35" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(-7.74 -47.74) rotate(311.67)" stroke="url(#line)" opacity="0.38" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(2.58 -47.97) rotate(320.11)" stroke="url(#line)" opacity="0.41" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(12.85 -47.27) rotate(328.51)" stroke="url(#line)" opacity="0.45" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(22.87 -45.65) rotate(336.76)" stroke="url(#line)" opacity="0.48" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(32.44 -43.14) rotate(344.78)" stroke="url(#line)" opacity="0.52" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(41.38 -39.79) rotate(352.56)" stroke="url(#line)" opacity="0.56" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(49.52 -35.67) rotate(360.17)" stroke="url(#line)" opacity="0.59" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(56.69 -30.85) rotate(367.73)" stroke="url(#line)" opacity="0.63" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(62.76 -25.44) rotate(375.37)" stroke="url(#line)" opacity="0.67" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(67.6 -19.52) rotate(383.2)" stroke="url(#line)" opacity="0.7" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(71.13 -13.23) rotate(391.28)" stroke="url(#line)" opacity="0.73" stroke-width="1.35"/>
+    <ellipse rx="104" ry="43" transform="translate(73.28 -6.68) rotate(399.58)" stroke="url(#line)" opacity="0.75" stroke-width="1.35"/>
+    <g transform="translate(110 45) scale(1.0)"><circle r="17" fill="url(#spark)"/><path d="M0-10Q.8-.9 12 0Q.8.9 0 10Q-.8.9-12 0Q-.8-.9 0-10Z" fill="#fff"/></g>
+    <g transform="translate(-126 -19) scale(1.45)"><circle r="17" fill="url(#spark)"/><path d="M0-10Q.8-.9 12 0Q.8.9 0 10Q-.8.9-12 0Q-.8-.9 0-10Z" fill="#fff"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2=".64">
+      <stop stop-color="#f37643"/><stop offset=".51" stop-color="#ffe89a"/><stop offset="1" stop-color="#f37643"/>
+    </linearGradient>
+    <radialGradient id="spark">
+      <stop stop-color="#ffe89a" stop-opacity=".9"/><stop offset="1" stop-color="#ffe89a" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="frame"><rect width="360" height="360" rx="88"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="360" height="360" fill="#573025"/>
+    <g transform="translate(180 180) scale(0.88)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(68 23) rotate(30)" stroke="url(#line)" stroke-width="1.5" opacity="0.22"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(64.11 21.69) rotate(32.77)" stroke="url(#line)" stroke-width="1.5" opacity="0.24"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(60.23 20.37) rotate(35.54)" stroke="url(#line)" stroke-width="1.5" opacity="0.26"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(56.34 19.06) rotate(38.31)" stroke="url(#line)" stroke-width="1.5" opacity="0.28"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(52.46 17.74) rotate(41.09)" stroke="url(#line)" stroke-width="1.5" opacity="0.3"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(48.57 16.43) rotate(43.86)" stroke="url(#line)" stroke-width="1.5" opacity="0.32"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(44.69 15.11) rotate(46.63)" stroke="url(#line)" stroke-width="1.5" opacity="0.34"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(40.8 13.8) rotate(49.4)" stroke="url(#line)" stroke-width="1.5" opacity="0.36"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(36.91 12.49) rotate(52.17)" stroke="url(#line)" stroke-width="1.5" opacity="0.38"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(33.03 11.17) rotate(54.94)" stroke="url(#line)" stroke-width="1.5" opacity="0.4"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(29.14 9.86) rotate(57.71)" stroke="url(#line)" stroke-width="1.5" opacity="0.42"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(25.26 8.54) rotate(60.49)" stroke="url(#line)" stroke-width="1.5" opacity="0.44"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(21.37 7.23) rotate(63.26)" stroke="url(#line)" stroke-width="1.5" opacity="0.46"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(17.49 5.91) rotate(66.03)" stroke="url(#line)" stroke-width="1.5" opacity="0.48"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(13.6 4.6) rotate(68.8)" stroke="url(#line)" stroke-width="1.5" opacity="0.5"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(9.71 3.29) rotate(71.57)" stroke="url(#line)" stroke-width="1.5" opacity="0.52"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(5.83 1.97) rotate(74.34)" stroke="url(#line)" stroke-width="1.5" opacity="0.54"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(1.94 0.66) rotate(77.11)" stroke="url(#line)" stroke-width="1.5" opacity="0.56"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-1.94 -0.66) rotate(79.89)" stroke="url(#line)" stroke-width="1.5" opacity="0.58"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-5.83 -1.97) rotate(82.66)" stroke="url(#line)" stroke-width="1.5" opacity="0.6"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-9.71 -3.29) rotate(85.43)" stroke="url(#line)" stroke-width="1.5" opacity="0.62"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-13.6 -4.6) rotate(88.2)" stroke="url(#line)" stroke-width="1.5" opacity="0.64"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-17.49 -5.91) rotate(90.97)" stroke="url(#line)" stroke-width="1.5" opacity="0.66"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-21.37 -7.23) rotate(93.74)" stroke="url(#line)" stroke-width="1.5" opacity="0.68"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-25.26 -8.54) rotate(96.51)" stroke="url(#line)" stroke-width="1.5" opacity="0.7"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-29.14 -9.86) rotate(99.29)" stroke="url(#line)" stroke-width="1.5" opacity="0.72"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-33.03 -11.17) rotate(102.06)" stroke="url(#line)" stroke-width="1.5" opacity="0.74"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-36.91 -12.49) rotate(104.83)" stroke="url(#line)" stroke-width="1.5" opacity="0.76"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-40.8 -13.8) rotate(107.6)" stroke="url(#line)" stroke-width="1.5" opacity="0.78"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-44.69 -15.11) rotate(110.37)" stroke="url(#line)" stroke-width="1.5" opacity="0.8"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-48.57 -16.43) rotate(113.14)" stroke="url(#line)" stroke-width="1.5" opacity="0.82"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-52.46 -17.74) rotate(115.91)" stroke="url(#line)" stroke-width="1.5" opacity="0.84"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-56.34 -19.06) rotate(118.69)" stroke="url(#line)" stroke-width="1.5" opacity="0.86"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-60.23 -20.37) rotate(121.46)" stroke="url(#line)" stroke-width="1.5" opacity="0.88"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-64.11 -21.69) rotate(124.23)" stroke="url(#line)" stroke-width="1.5" opacity="0.9"/>
+    <rect x="-92" y="-92" width="184" height="184" rx="43" transform="translate(-68 -23) rotate(127)" stroke="url(#line)" stroke-width="1.5" opacity="0.92"/>
+    <g transform="translate(129 -66) scale(1.0)"><circle r="17" fill="url(#spark)"/><path d="M0-10Q.8-.9 12 0Q.8.9 0 10Q-.8.9-12 0Q-.8-.9 0-10Z" fill="#fff"/></g>
+    <g transform="translate(-98 77) scale(1.0)"><circle r="17" fill="url(#spark)"/><path d="M0-10Q.8-.9 12 0Q.8.9 0 10Q-.8.9-12 0Q-.8-.9 0-10Z" fill="#fff"/></g>
+    </g>
+  </g>
+</svg>

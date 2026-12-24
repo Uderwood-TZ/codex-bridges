@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Codex Bridges — 10 open-source Windows plugins for Codex</title>
+  <meta name="description" content="Find Windows MCP plugins for Gemini Desktop, OpenCode, DeepSeek, OpenAI, Antigravity, Grok, Qianwen, Kimi and Capy. Compare features and copy install commands.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/">
+  <link rel="alternate" hreflang="en" href="https://uderwood-tz.github.io/codex-bridges/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://uderwood-tz.github.io/codex-bridges/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://uderwood-tz.github.io/codex-bridges/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Codex Bridges — 10 open-source Windows plugins for Codex">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/">
+  <meta property="og:description" content="Find Windows MCP plugins for Gemini Desktop, OpenCode, DeepSeek, OpenAI, Antigravity, Grok, Qianwen, Kimi and Capy. Compare features and copy install commands.">
+  <meta property="og:image" content="https://uderwood-tz.github.io/codex-bridges/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <div class="bar">
+    <nav class="wrap" aria-label="Site">
+      <a class="brand" href="./"><img src="assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+      <a class="lang" href="zh/" lang="zh-Hans">中文</a>
+      <a class="repo" href="https://github.com/Uderwood-TZ/codex-bridges">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+    </nav>
+  </div>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="art" src="assets/wave.svg" alt="">
+        <div class="intro">
+          <h1>Call your AI tools<br><em>from Codex.</em></h1>
+          <p>Explore 10 Windows plugins across nine open-source projects. Pick one to use with an <b>@</b> mention.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap catalog" aria-label="Bridge directory">
+      <div class="toolbar" hidden>
+        <div class="filters" role="group" aria-label="Connection type"><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="desktop" aria-pressed="false">Desktop</button><button type="button" data-filter="web" aria-pressed="false">Web chat</button><button type="button" data-filter="cli" aria-pressed="false">CLI</button><button type="button" data-filter="api" aria-pressed="false">API</button></div>
+        <span class="count" role="status"></span>
+      </div>
+      <div class="grid">
+      <article class="card" data-group="desktop" id="gemini-desktop-bridge">
+        <header>
+          <img src="assets/gemini-desktop-bridge.svg" width="52" height="52" alt="">
+          <h2>Gemini Desktop</h2>
+          <span class="kind">Desktop</span>
+        </header>
+        <p>Chat with Gemini or hand off a longer Task. Check progress by job ID while you keep working.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/gemini-desktop-bridge#quick-start" data-for="gemini-desktop-bridge" aria-label="Install Gemini Desktop">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/gemini-desktop-bridge" aria-label="Gemini Desktop GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-gemini-desktop-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-gemini-desktop-bridge">Gemini Desktop</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Install PowerShell 7 and Gemini for Windows. Sign in and fully quit the ordinary Gemini app before the first call. Review the Task disclosure on first use.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/gemini-desktop-bridge
+codex plugin add gemini-desktop-bridge@gemini-desktop-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@Gemini Desktop Bridge</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/gemini-desktop-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="cli" id="opencode-bridge">
+        <header>
+          <img src="assets/opencode-bridge.svg" width="52" height="52" alt="">
+          <h2>OpenCode</h2>
+          <span class="kind">CLI</span>
+        </header>
+        <p>Run up to four coding jobs per MCP instance. Choose a model and resume a saved session later.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/opencode-bridge#quick-start" data-for="opencode-bridge" aria-label="Install OpenCode">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/opencode-bridge" aria-label="OpenCode GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-opencode-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-opencode-bridge">OpenCode</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Install OpenCode CLI or OpenCode Desktop with ACP support and configure a working model. Use list_models to see the choices for your workspace.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/opencode-bridge
+codex plugin add opencode@opencode-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@OpenCode</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/opencode-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="web" id="deepseek-web-bridge">
+        <header>
+          <img src="assets/deepseek-web-bridge.svg" width="52" height="52" alt="">
+          <h2>DeepSeek</h2>
+          <span class="kind">Web</span>
+        </header>
+        <p>Research a question with Deep Thinking and Smart Search on. Save the answer and available source links.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/deepseek-web-bridge#quick-start" data-for="deepseek-web-bridge" aria-label="Install DeepSeek">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/deepseek-web-bridge" aria-label="DeepSeek GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-deepseek-web-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-deepseek-web-bridge">DeepSeek</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Use Chrome and a DeepSeek account. The bridge checks both research switches before sending your question.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/deepseek-web-bridge.git
+Set-Location deepseek-web-bridge
+codex plugin marketplace add .
+codex plugin add deepseek-web@deepseek-web-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Sign in to the dedicated profile</h3>
+            <div class="command">
+              <pre><code>python authorize.py start</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <p>Complete sign-in in the dedicated window. Then run the next command to return the browser to the background.</p>
+            <div class="command">
+              <pre><code>python authorize.py finish</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@DeepSeek</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/deepseek-web-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="api" id="openai-personal-bridge">
+        <header>
+          <img src="assets/openai-personal-bridge.svg" width="52" height="52" alt="">
+          <h2>OpenAI Personal</h2>
+          <span class="kind">API</span>
+        </header>
+        <p>Use the Responses API with your project key. Set the model and reasoning effort for each call.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/openai-personal-bridge#quick-start" data-for="openai-personal-bridge" aria-label="Install OpenAI Personal">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/openai-personal-bridge" aria-label="OpenAI Personal GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-openai-personal-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-openai-personal-bridge">OpenAI Personal</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Generation uses your project's API quota. Keep your key in the local credential store or set OPENAI_PERSONAL_API_KEY in the environment.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/openai-personal-bridge.git
+Set-Location openai-personal-bridge
+codex plugin marketplace add .
+codex plugin add openai-personal@openai-personal-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Store a project key locally</h3>
+            <div class="command">
+              <pre><code>.\connect.cmd</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@OpenAI Personal</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/openai-personal-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="cli" id="antigravity-bridge">
+        <header>
+          <img src="assets/antigravity-bridge.svg" width="52" height="52" alt="">
+          <h2>Antigravity</h2>
+          <span class="kind">CLI</span>
+        </header>
+        <p>Get a second review of a local checkout through the Antigravity CLI. Use plan mode to investigate a bug.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/antigravity-bridge#quick-start" data-for="antigravity-bridge" aria-label="Install Antigravity">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/antigravity-bridge" aria-label="Antigravity GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-antigravity-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-antigravity-bridge">Antigravity</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Install and authorize the official Antigravity CLI. The agent runs with its own sandbox and reports interactive permission requests as cancelled.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/antigravity-bridge
+codex plugin add antigravity@antigravity-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@Antigravity</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/antigravity-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="web" id="grok-web-bridge">
+        <header>
+          <img src="assets/grok-web-bridge.svg" width="52" height="52" alt="">
+          <h2>Grok</h2>
+          <span class="kind">Web</span>
+        </header>
+        <p>Use Build mode in a dedicated browser. Get the reply and a link to the original Grok conversation.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/grok-web-bridge#quick-start" data-for="grok-web-bridge" aria-label="Install Grok">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/grok-web-bridge" aria-label="Grok GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-grok-web-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-grok-web-bridge">Grok</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Use Chrome and a Grok account with Build access. The bridge verifies Build before sending and gives each request a new chat.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/grok-web-bridge.git
+Set-Location grok-web-bridge
+codex plugin marketplace add .
+codex plugin add grok@grok-web-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Sign in to the dedicated profile</h3>
+            <div class="command">
+              <pre><code>python authorize.py start</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <p>Complete sign-in in the dedicated window. Then run the next command to return the browser to the background.</p>
+            <div class="command">
+              <pre><code>python authorize.py finish</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@Grok</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/grok-web-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="desktop" id="qianwen-desktop-bridge">
+        <header>
+          <img src="assets/qianwen-desktop-bridge.svg" width="52" height="52" alt="">
+          <h2>Qianwen</h2>
+          <span class="kind">Desktop</span>
+        </header>
+        <p>Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge#quick-start" data-for="qianwen-desktop-bridge" aria-label="Install Qianwen">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge" aria-label="Qianwen GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-qianwen-desktop-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-qianwen-desktop-bridge">Qianwen</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Sign in to Qianwen for Windows and quit its regular window. Quick and Go! share a queue. Go! can use authorized local file access.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/qianwen-desktop-bridge
+codex plugin add qianwen-quick@qianwen-desktop-bridge
+codex plugin add qianwen-go@qianwen-desktop-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@千问快速</code> / <code>@千问Go!</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="web" id="kimi-web-bridge">
+        <header>
+          <img src="assets/kimi-web-bridge.svg" width="52" height="52" alt="">
+          <h2>Kimi</h2>
+          <span class="kind">Web</span>
+        </header>
+        <p>Send a draft for a fresh review with Standard reasoning. Save the reply as Markdown in its own folder.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/kimi-web-bridge#quick-start" data-for="kimi-web-bridge" aria-label="Install Kimi">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/kimi-web-bridge" aria-label="Kimi GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-kimi-web-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-kimi-web-bridge">Kimi</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Use Chrome and a Kimi account. The bridge selects an available Auto, Fast or Flash model and checks the reasoning level.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/kimi-web-bridge.git
+Set-Location kimi-web-bridge
+codex plugin marketplace add .
+codex plugin add kimi@kimi-web-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Sign in to the dedicated profile</h3>
+            <div class="command">
+              <pre><code>python authorize.py start</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <p>Complete sign-in in the dedicated window. Then run the next command to return the browser to the background.</p>
+            <div class="command">
+              <pre><code>python authorize.py finish</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@Kimi</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/kimi-web-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      <article class="card" data-group="desktop" id="capy-desktop-bridge">
+        <header>
+          <img src="assets/capy-desktop-bridge.svg" width="52" height="52" alt="">
+          <h2>Capy</h2>
+          <span class="kind">Experimental</span>
+        </header>
+        <p>Check the ad-supported DeepSeek route before sending. Live tests verified the rejection path only.</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/capy-desktop-bridge#quick-start" data-for="capy-desktop-bridge" aria-label="Install Capy">Install guide <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/capy-desktop-bridge" aria-label="Capy GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-capy-desktop-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="Close">×</button>
+            <h2 id="name-capy-desktop-bridge">Capy</h2>
+            <div class="requirements">Windows · Python 3.10+ · Codex with local plugins</div>
+            <p>Sign in to Capy Desktop and close it fully. The bridge requires DeepSeek V4.1 Flash 1214, Max and Ultrafast. Successful inference on an eligible account remains unverified.</p>
+            <h3>Install in PowerShell</h3>
+            <div class="command">
+              <pre><code>git clone https://github.com/Uderwood-TZ/capy-desktop-bridge.git
+Set-Location capy-desktop-bridge
+codex plugin marketplace add .
+codex plugin add capy@capy-desktop-bridge</code></pre>
+              <button class="copy" type="button" aria-label="Copy" title="Copy"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>Check the connection</h3>
+            <p>Start a new Codex chat, select <code>@Capy</code> and ask it to run <code>status</code>.</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/capy-desktop-bridge#quick-start">Full instructions on GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <span>Independent community plugins. Check each provider's account and usage requirements.</span>
+    <a href="https://github.com/Uderwood-TZ/codex-bridges/issues/new">Report an issue <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+  </footer>
+</body>
+</html>

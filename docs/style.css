@@ -1,0 +1,128 @@
+:root {
+  color-scheme: light;
+  --ink: #111a32;
+  --muted: #515d74;
+  --blue: #2c46d9;
+  --line: #dce2ec;
+  font: 16px/1.55 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--ink);
+  background: #f8f9fc;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body, h1, h2, h3, p, pre { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--blue); }
+button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+:focus-visible { outline: 3px solid #4684ff; outline-offset: 4px; }
+.wrap { width: min(1168px, 90%); margin-inline: auto; }
+.bar { background: white; border-bottom: 1px solid var(--line); }
+nav, .brand, .repo, .card header, .card footer, .toolbar, .filters, .foot, .end, .foot a, .card a {
+  display: flex;
+  align-items: center;
+}
+nav { height: 72px; gap: 26px; font-weight: 600; font-size: 15px; }
+.brand { margin-right: auto; gap: 11px; font-size: 21px; letter-spacing: -.8px; font-weight: 700; }
+.repo { gap: 6px; border: 1px solid #cdd4e2; padding: 7px 15px; border-radius: 9px; }
+.lang { font-size: 14px; color: var(--muted); }
+.hero { overflow: hidden; background: linear-gradient(110deg,#fff 3%,#f5f8ff 55%,#edf3ff); border-bottom: 1px solid var(--line); }
+.hero .wrap { position: relative; }
+.art { position: absolute; width: 66%; top: 50%; right: -9%; transform: translateY(-50%); }
+.intro { position: relative; width: 52%; padding: 58px 0 61px; }
+h1 { font-size: clamp(44px,5.25vw,76px); line-height: 1.045; letter-spacing: -.067em; font-weight: 710; }
+em { font-style: normal; color: var(--blue); }
+.intro p { font-size: 18px; color: var(--muted); margin-top: 22px; line-height: 1.55; max-width: 475px; width: 90%; }
+.intro b { color: var(--blue); }
+:lang(zh-Hans) h1 { letter-spacing: -.04em; font-size: clamp(42px,4.6vw,64px); line-height: 1.18; }
+:lang(zh-Hans) .intro p { line-height: 1.8; }
+.catalog { padding-block: 36px 60px; }
+.toolbar, .card footer, .foot, .end { justify-content: space-between; gap: 12px; }
+.toolbar { margin-bottom: 24px; }
+.filters { gap: 5px; flex-wrap: wrap; }
+.filters button { color: var(--muted); font-size: 15px; padding: 8px 17px; border-radius: 24px; font-weight: 600; }
+.filters button:hover { background: #e8edfa; }
+.filters [aria-pressed=true], .filters [aria-pressed=true]:hover { color: white; background: var(--ink); }
+.count { color: var(--muted); font-size: 14px; }
+.grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.card {
+  background: white;
+  padding: 24px 24px 20px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  box-shadow: 0 3px 8px #1f326006;
+  display: flex;
+  flex-direction: column;
+  scroll-margin-block: 45px;
+}
+.card:target { border-color: #737df2; box-shadow: 0 0 0 3px #ebeefe; }
+.card header { gap: 13px; }
+.card h2 { font-size: 20px; line-height: 1.2; letter-spacing: -.6px; font-weight: 680; }
+.kind { margin-left: auto; font-weight: 500; font-size: 12px; color: #5e6980; }
+#capy-desktop-bridge .kind { color: #96460c; }
+.card > p { margin: 18px 0 24px; font-size: 15.5px; color: var(--muted); flex: 1; }
+.card footer { border-top: 1px solid #e7eaf2; padding-top: 16px; }
+.card a, .foot a { gap: 4px; font-size: 14px; font-weight: 600; }
+.card a:hover, .foot a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.card .setup, .end a { color: var(--blue); }
+.setup span { font-size: 18px; line-height: 1; }
+.foot { padding-block: 23px 32px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
+.foot a { flex-shrink: 0; }
+dialog {
+  color: var(--ink);
+  border: 0;
+  border-radius: 20px;
+  max-height: 88vh;
+  padding: 0;
+  width: min(660px,92vw);
+  max-width: 92vw;
+  box-shadow: 0 30px 110px #10204442;
+}
+dialog::backdrop { background: #10183275; }
+body:has(dialog[open]) { overflow: hidden; }
+.dialog-body { padding: 32px; overflow-wrap: anywhere; }
+.card dialog h2 { font-size: 30px; padding-right: 40px; }
+dialog h3 { font-size: 17px; margin: 22px 0 9px; }
+dialog p { font-size: 15px; color: var(--muted); margin-block: 12px; }
+.requirements { color: var(--blue); margin-top: 10px; font-weight: 600; font-size: 14px; }
+.close { position: absolute; top: 20px; right: 20px; font-size: 25px; line-height: 36px; width: 36px; border-radius: 50%; background: #f2f4f9; }
+.command { position: relative; border-radius: 12px; color: #f4f8ff; background: #111b33; }
+pre { padding: 16px; margin-right: 45px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+code { font: 14px/1.6 Consolas,monospace; }
+.copy { position: absolute; top: 9px; right: 9px; padding: 8px; line-height: 0; border-radius: 6px; }
+.copy:hover, .copy:focus-visible { background: #354363; }
+.copy.success { color: #86ffd2; }
+.end { flex-wrap: wrap; padding-top: 10px; color: #126442; font-size: 14px; }
+@media (max-width: 1090px) {
+  .grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .intro p { font-size: 16px; }
+}
+@media (max-width: 735px) {
+  .grid { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .wrap { width: 91%; }
+  nav { height: 61px; gap: 14px; }
+  .brand { font-size: 18px; gap: 8px; }
+  .brand img { width: 29px; height: 29px; }
+  .repo { font-size: 14px; border: none; padding: 5px 0; gap: 2px; }
+  .lang { font-size: 13px; }
+  .hero .wrap { display: flex; flex-direction: column-reverse; }
+  .intro { width: 100%; padding: 36px 0 4px; }
+  .intro p { width: 100%; margin-top: 16px; }
+  h1 { font-size: clamp(36px,10.6vw,57px); }
+  :lang(zh-Hans) h1 { font-size: clamp(33px,10vw,48px); }
+  .art { position: relative; right: 0; transform: none; height: auto; width: 100%; max-height: 174px; object-fit: contain; margin-block: -6px 3px; }
+  .catalog { padding-block: 23px 32px; }
+  .count { display: none; }
+  .filters { width: 100%; gap: 2px; justify-content: space-between; }
+  .filters button { padding: 7px 9px; font-size: 13px; }
+  .toolbar { margin-bottom: 17px; }
+  .card { padding: 19px 20px 16px; }
+  .card > p { margin: 13px 0 17px; }
+  .dialog-body { padding: 23px 19px; }
+  .foot { flex-wrap: wrap; }
+}
+@media (max-width: 376px) {
+  nav { gap: 9px; }
+  .brand { font-size: 16px; }
+  .filters button { padding-inline: 5px; }
+  .card h2 { font-size: 18px; }
+}
