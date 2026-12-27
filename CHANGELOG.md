@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.3.0
+
+### A new home for 11 Windows plugins
+
+- **Find a plugin.** The English and Chinese homepages open with five original floating illustrations. The main button jumps to the [plugin directory](https://uderwood-tz.github.io/codex-bridges/#catalog). Filter the 10 open-source projects by desktop, web, CLI or API. Qianwen Quick and Qianwen Go! share one project and have separate plugin IDs.
+- **Choose an installation path.** The navigation takes you directly to the [marketplace command](https://uderwood-tz.github.io/codex-bridges/#marketplace). After adding the marketplace, tick the checkbox to see shorter install commands. Existing standalone installations can stay in place.
+- **Follow an example.** The new [26-second video](https://uderwood-tz.github.io/codex-bridges/zh/demo/) uses the updated interface and Chinese captions. It shows where to copy the marketplace command, open the OpenCode guide and check the connection in a new conversation. The final QR code opens the Chinese marketplace instructions.
+- **Navigate on smaller screens.** Both homepages, all ten guides and the video page share a compact mobile menu. The header changes from dark to light as you scroll. The language switch on the homepage preserves direct links to sections, and the artwork respects reduced motion.
+- **Compatibility.** This release changes the website and documentation only. All 11 plugin IDs, pinned sources and runtime settings are unchanged. No reinstall is required.
+
+### 新版插件目录
+
+- **快速找插件。** 中英文首页采用黑色首屏和五幅原创动态图形。点击「浏览 11 个插件」即可进入[插件目录](https://uderwood-tz.github.io/codex-bridges/zh/#catalog)，按桌面版、网页版、CLI 或 API 筛选 10 个开源项目。千问快速和千问 Go! 共用一个项目，各有独立入口。
+- **按安装方式复制命令。** 从导航栏进入[添加插件市场](https://uderwood-tz.github.io/codex-bridges/zh/#marketplace)，添加后勾选「我已添加合集」，各项目会显示对应的简短安装命令。已经装好独立版的用户可以保留现有安装。
+- **跟着新版界面操作。** 重新录制了带中文字幕的 [26 秒演示](https://uderwood-tz.github.io/codex-bridges/zh/demo/)，以 OpenCode 为例，展示如何添加插件市场、复制安装命令和在新对话中检查连接。片尾二维码可直达中文安装说明。
+- **手机浏览。** 中英文首页、10 个详情页和演示页统一使用折叠菜单。滚动到浅色区域时导航栏随页面变色。在首页切换语言能保留当前章节链接，开启系统的减少动态效果选项后插图保持静止。
+- **兼容性。** 本版只更新网站和文档。11 个插件的标识、锁定的源码版本及运行设置均保持不变，无需重装。
+
+### Checks / 验证
+
+Tested both languages at 320, 393, 768, 1024 and 1440 px. Checks covered navigation, all five filter states, standalone and marketplace commands, all ten project guides and 1080p video playback. Decoded the final QR code from the rendered MP4.
+
+在五种屏幕宽度下检查了中英文网页，覆盖导航、五种筛选状态、两套安装命令、全部详情页和 1080p 视频播放。另从最终视频中解码核对了片尾二维码。
+
 ## 1.2.1
 
 ### Plugin directory update

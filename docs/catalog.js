@@ -9,7 +9,7 @@ if (share) {
       status.textContent = "请复制浏览器地址栏中的链接";
     }
   });
-} else {
+} else if (document.querySelector(".catalog")) {
   initializeCatalog();
 }
 
@@ -76,6 +76,9 @@ function initializeCatalog() {
     if (location.hash === "#marketplace") market.open = true;
   }
   revealMarket();
+  for (const link of document.querySelectorAll('a[href="#marketplace"]')) {
+    link.addEventListener("click", () => { market.open = true; });
+  }
   window.addEventListener("hashchange", revealMarket);
   const standalone = new Map(entries.map(entry => {
     const code = entry.querySelector(".command code");
@@ -121,5 +124,39 @@ function initializeCatalog() {
         }
       });
     }
+  }
+}
+
+const $ = (s) => document.querySelector(s);
+const navBar = $(".header");
+const menu = $("#menu");
+const burger = $(".hamb");
+function setMenu(show){
+  menu.classList.toggle("open",show);
+  burger.setAttribute("aria-expanded",String(show));
+}
+function tone(){
+  if (!$(".intro")) return;
+  navBar.classList.toggle("light",$(".intro").getBoundingClientRect().bottom < 137);
+}
+window.addEventListener("scroll",tone,{passive:true});
+window.addEventListener("resize",tone);
+window.addEventListener("pageshow",tone);
+tone();
+burger.onclick=()=>setMenu(!menu.classList.contains("open"));
+document.addEventListener("click",e=>{if(!burger.contains(e.target))setMenu(false)});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape" && menu.classList.contains("open")){setMenu(false);burger.focus()}
+});
+
+if ($(".catalog")) {
+  const language = $(".lang");
+  const updateLink = () => {
+    language.hash = location.hash;
+  };
+  window.addEventListener("hashchange", updateLink);
+  updateLink();
+  for (const filter of document.querySelectorAll("[data-filter]")) {
+    filter.addEventListener("click", updateLink);
   }
 }

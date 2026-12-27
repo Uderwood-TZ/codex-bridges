@@ -2,11 +2,11 @@
 
 <div align="center">
 
-**[Browse the catalog](https://uderwood-tz.github.io/codex-bridges/)** &nbsp;·&nbsp; **[中文安装指南](https://uderwood-tz.github.io/codex-bridges/zh/)** &nbsp;·&nbsp; [26 秒演示](https://uderwood-tz.github.io/codex-bridges/zh/demo/) &nbsp;·&nbsp; [Release notes](CHANGELOG.md)
+**[Browse the catalog](https://uderwood-tz.github.io/codex-bridges/#catalog)** &nbsp;·&nbsp; **[中文安装指南](https://uderwood-tz.github.io/codex-bridges/zh/#marketplace)** &nbsp;·&nbsp; [26 秒演示](https://uderwood-tz.github.io/codex-bridges/zh/demo/) &nbsp;·&nbsp; [Release notes](CHANGELOG.md)
 
 </div>
 
-Pick a tool you already use and call it from a Codex conversation on Windows. The [installation guide](https://uderwood-tz.github.io/codex-bridges/) gives you the PowerShell commands, sign-in steps and exact `@` mention for each project.
+Pick a tool you already use and call it from a Codex conversation on Windows. [See how it works](https://uderwood-tz.github.io/codex-bridges/#how), then open a project’s installation guide for the PowerShell commands, sign-in steps and exact `@` mention for each project.
 
 ## Add the marketplace
 
@@ -91,3 +91,6 @@ codex plugin marketplace add Uderwood-TZ/codex-bridges
 [中文目录](https://uderwood-tz.github.io/codex-bridges/zh/)收录了 10 个独立开源项目，共 11 个 Codex 插件。选择桌面版、网页版、命令行或 API，点击安装指南即可复制相应的 PowerShell 命令。千问快速与千问 Go! 共用一个仓库，各有独立入口。
 
 The directory is independently maintained. Each linked project publishes its own code and release history. [MIT license](LICENSE)
+
+
+The website uses [Google Sans Flex](https://fonts.google.com/specimen/Google+Sans+Flex) under the [SIL Open Font License](docs/assets/OFL.txt).
