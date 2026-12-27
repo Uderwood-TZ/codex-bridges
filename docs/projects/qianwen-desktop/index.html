@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qianwen for Codex · Choose between Quick and Go!</title>
+  <meta name="description" content="Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/qianwen-desktop/">
+  <meta property="og:title" content="Qianwen for Codex · Choose between Quick and Go!">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/qianwen-desktop/">
+  <meta property="og:description" content="Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css?v=1.2.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Qianwen", "description": "Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/qianwen-desktop/", "codeRepository": "https://github.com/Uderwood-TZ/qianwen-desktop-bridge", "programmingLanguage": "Python"}</script>
+</head>
+<body>
+  <div class="bar"><nav class="wrap" aria-label="Project navigation">
+    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge">GitHub ↗</a>
+  </nav></div>
+  <main class="wrap guide">
+    <header><img class="project-icon" width="84" height="84" src="../../assets/qianwen-desktop-bridge.svg" alt=""><div><span>WINDOWS  /  DESKTOP</span><h1>Qianwen</h1></div></header>
+    <div class="deck">@千问快速 · @千问Go!</div>
+    <p>Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>Choose between Quick and Go!</h2><blockquote><b>@千问Go!</b> Compare the headers of the two CSV files I select. List differences without writing to either file.</blockquote><p>Choose Quick for a research question. Go! uses the local computer by default, so specify the exact files it may read.</p>
+  <h2>Install on Windows</h2><p>Use Python 3.10+ and Codex with local plugin support. Sign in to Qianwen for Windows and quit its regular window. Quick and Go! share a queue. Go! can use authorized local file access.</p>
+  <div class="command"><pre><code>codex plugin marketplace add Uderwood-TZ/qianwen-desktop-bridge
+codex plugin add qianwen-quick@qianwen-desktop-bridge
+codex plugin add qianwen-go@qianwen-desktop-bridge</code></pre></div>
+
+  <p>Open a new conversation, choose <b>@千问快速 · @千问Go!</b> and request <code>status</code>. Already using the <a href="../../#marketplace">shared marketplace</a>? Pick a single installation source for each plugin.</p>
+  <div class="zh" lang="zh-Hans" id="zh"><h2>千问 中文指南</h2><p>千问快速默认开启思考研究。千问 Go! 默认使用标准模式，在本地电脑执行任务。登录 Windows 版千问后完全退出普通窗口。两个插件共用队列，Go! 能在授权范围内读写本地文件。</p><p>快速适合资料研究。Go! 默认在本地电脑执行，请写明允许读取的具体文件。 <a href="../../zh/#qianwen-desktop-bridge">查看中文安装步骤 →</a></p></div>
+    <section><h2>Related projects</h2><p>Check a source with <a href="../deepseek-web/">DeepSeek</a>, or plot two numeric columns from a local file with <a href="../origin/">OriginPro 2027</a>.</p><p lang="zh-Hans">用 <a href="../deepseek-web/">DeepSeek</a> 核查资料来源，或用 <a href="../origin/">OriginPro 2027</a> 把本地表格的两列数值画成可编辑的图。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/qianwen-desktop-bridge">GitHub / Qianwen ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>

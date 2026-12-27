@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepSeek for Codex · Check a claim against its sources</title>
+  <meta name="description" content="Research a question with Deep Thinking and Smart Search on. Save the answer and available source links.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/deepseek-web/">
+  <meta property="og:title" content="DeepSeek for Codex · Check a claim against its sources">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/deepseek-web/">
+  <meta property="og:description" content="Research a question with Deep Thinking and Smart Search on. Save the answer and available source links.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css?v=1.2.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "DeepSeek", "description": "Research a question with Deep Thinking and Smart Search on. Save the answer and available source links.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/deepseek-web/", "codeRepository": "https://github.com/Uderwood-TZ/deepseek-web-bridge", "programmingLanguage": "Python"}</script>
+</head>
+<body>
+  <div class="bar"><nav class="wrap" aria-label="Project navigation">
+    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/deepseek-web-bridge">GitHub ↗</a>
+  </nav></div>
+  <main class="wrap guide">
+    <header><img class="project-icon" width="84" height="84" src="../../assets/deepseek-web-bridge.svg" alt=""><div><span>WINDOWS  /  WEB CHAT</span><h1>DeepSeek</h1></div></header>
+    <div class="deck">@DeepSeek</div>
+    <p>Research a question with Deep Thinking and Smart Search on. Save the answer and available source links.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/deepseek-web-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>Check a claim against its sources</h2><blockquote><b>@DeepSeek</b> Find the original report for the claim I paste below. Quote the metric definition and list any missing evidence.</blockquote><p>Look in the job folder for the answer and available source links. Open the cited source to confirm the wording.</p>
+  <h2>Install on Windows</h2><p>Use Python 3.10+ and Codex with local plugin support. Use Chrome and a DeepSeek account. The bridge checks both research switches before sending your question.</p>
+  <div class="command"><pre><code>git clone https://github.com/Uderwood-TZ/deepseek-web-bridge.git
+Set-Location deepseek-web-bridge
+codex plugin marketplace add .
+codex plugin add deepseek-web@deepseek-web-bridge</code></pre></div>
+  <p>From the cloned repository, run <code>python authorize.py start</code>. Complete sign-in in the dedicated window, then run <code>python authorize.py finish</code> to return the browser to the background.</p>
+  <p>Open a new conversation, choose <b>@DeepSeek</b> and request <code>status</code>. Already using the <a href="../../#marketplace">shared marketplace</a>? Pick a single installation source for each plugin.</p>
+  <div class="zh" lang="zh-Hans" id="zh"><h2>DeepSeek 中文指南</h2><p>默认开启深度思考和智能搜索。每次研究的回答和可用来源链接都会保存在任务目录。需要 Chrome 和 DeepSeek 账号。发送问题前会核对深度思考和智能搜索的开关状态。</p><p>任务目录里有回答和可用的来源链接。请打开原文核查指标定义。 <a href="../../zh/#deepseek-web-bridge">查看中文安装步骤 →</a></p></div>
+    <section><h2>Related projects</h2><p>Try <a href="../kimi-web/">Kimi</a> for a critique of the argument. The experimental <a href="../capy-desktop/">Capy</a> bridge checks a separate DeepSeek route before sending.</p><p lang="zh-Hans">用 <a href="../kimi-web/">Kimi</a> 复核论证。实验性的 <a href="../capy-desktop/">Capy</a> 可在发送前检查另一条 DeepSeek 线路。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/deepseek-web-bridge">GitHub / DeepSeek ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>

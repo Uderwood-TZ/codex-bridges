@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PICS · A partition-of-unity solver for coupled partial differential equations</title>
+  <meta name="description" content="PICS combines a geometry-aware partition of unity with certificate-guided sampling. Three two-dimensional benchmarks compare five reconstructed fields against known analytical solutions.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/pics/">
+  <meta property="og:title" content="PICS · A partition-of-unity solver for coupled partial differential equations">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/pics/">
+  <meta property="og:description" content="PICS combines a geometry-aware partition of unity with certificate-guided sampling. Three two-dimensional benchmarks compare five reconstructed fields against known analytical solutions.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css?v=1.2.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "PICS", "description": "PICS combines a geometry-aware partition of unity with certificate-guided sampling. Three two-dimensional benchmarks compare five reconstructed fields against known analytical solutions.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/pics/", "codeRepository": "https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations", "programmingLanguage": "Python"}</script>
+</head>
+<body>
+  <div class="bar"><nav class="wrap" aria-label="Project navigation">
+    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations">GitHub ↗</a>
+  </nav></div>
+  <main class="wrap guide">
+    <header><div class="sigil">∇</div><div><span>SCIENTIFIC COMPUTING  /  PDE</span><h1>PICS</h1></div></header>
+    <div class="deck">A partition-of-unity solver for coupled partial differential equations</div>
+    <p>PICS combines a geometry-aware partition of unity with certificate-guided sampling. Three two-dimensional benchmarks compare five reconstructed fields against known analytical solutions.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>Inspect a coupled solution near an interface</h2><p>Start with Case 1. Keep the field and error panels side by side and compare PICS, PINN, DGM and DRM near the interface. Check the error scale for each field before comparing plots.</p><div class="facts"><div>Case 1<b>Interface recovery</b></div><div>Case 2<b>Thermo-viscous flow</b></div><div>Case 3<b>Electrostatic coupling</b></div></div><p>To regenerate figures from the stored results, run <code>python replot_all_cases_like_sample_v11.py</code> in the repository root.</p>
+  <p><a href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations#benchmarks">See the reported results ↗</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/j.camwa.2026.09.026">Read the paper in Computers &amp; Mathematics with Applications ↗</a></p>
+  <h2>Run one case</h2>
+  <p>Start in a fresh Python environment with Git LFS installed. Follow the <a href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations#quick-start">project instructions</a> for platform-specific PyTorch builds.</p>
+  <div class="command"><pre><code>git lfs install
+git clone https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations.git
+cd PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations
+git lfs pull
+python -m pip install torch numpy matplotlib pillow
+cd &quot;case 1/PICS&quot;
+python pics_case01.py --seed 1234</code></pre></div>
+  <div class="zh" lang="zh-Hans" id="zh"><h2>中文复现指南</h2><p>PICS 将几何自适应的单位分解与证书引导采样结合。先看算例一中界面附近的五个物理场，再对照 PICS、PINN、DGM 和 DRM 的误差图。比较前请核对各场的色标范围。</p><p>安装 Git LFS 后，在独立 Python 环境中运行上面的命令。训练前请确认脚本和数据文件已下载完整。也可以先<a href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations#benchmarks">查看论文配套结果</a>。</p></div>
+    <section><h2>Related projects</h2><p>To study the effect of changing the network architecture under a fixed training protocol, see <a href="../lnn-pinn/">LNN-PINN</a>. Use <a href="../origin/">OriginPro 2027</a> to plot an exported two-column trace.</p><p lang="zh-Hans"><a href="../lnn-pinn/">LNN-PINN</a> 展示了如何在固定训练流程下考察网络结构的影响。要绘制两列数值记录，可先导出 CSV，再用 <a href="../origin/">OriginPro 2027</a>。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations">GitHub / PICS ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capy for Codex · Check route availability before a prompt</title>
+  <meta name="description" content="Check the ad-supported DeepSeek route before sending. Live tests verified the rejection path only.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/capy-desktop/">
+  <meta property="og:title" content="Capy for Codex · Check route availability before a prompt">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/capy-desktop/">
+  <meta property="og:description" content="Check the ad-supported DeepSeek route before sending. Live tests verified the rejection path only.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css?v=1.2.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Capy", "description": "Check the ad-supported DeepSeek route before sending. Live tests verified the rejection path only.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/capy-desktop/", "codeRepository": "https://github.com/Uderwood-TZ/capy-desktop-bridge", "programmingLanguage": "Python"}</script>
+</head>
+<body>
+  <div class="bar"><nav class="wrap" aria-label="Project navigation">
+    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/capy-desktop-bridge">GitHub ↗</a>
+  </nav></div>
+  <main class="wrap guide">
+    <header><img class="project-icon" width="84" height="84" src="../../assets/capy-desktop-bridge.svg" alt=""><div><span>WINDOWS  /  DESKTOP</span><h1>Capy</h1></div></header>
+    <div class="deck">@Capy</div>
+    <p>Check the ad-supported DeepSeek route before sending. Live tests verified the rejection path only.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/capy-desktop-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>Check route availability before a prompt</h2><blockquote><b>@Capy</b> Run status. Report whether the required model, Max reasoning and Ultrafast speed are available. Do not send a prompt.</blockquote><p>A rejected route is a diagnostic result. A successful model response on the required route remains unverified.</p>
+  <h2>Install on Windows</h2><p>Use Python 3.10+ and Codex with local plugin support. Sign in to Capy Desktop and close it fully. The bridge requires DeepSeek V4.1 Flash 1214, Max and Ultrafast. Successful inference on an eligible account remains unverified.</p>
+  <div class="command"><pre><code>git clone https://github.com/Uderwood-TZ/capy-desktop-bridge.git
+Set-Location capy-desktop-bridge
+codex plugin marketplace add .
+codex plugin add capy@capy-desktop-bridge</code></pre></div>
+
+  <p>Open a new conversation, choose <b>@Capy</b> and request <code>status</code>. Already using the <a href="../../#marketplace">shared marketplace</a>? Pick a single installation source for each plugin.</p>
+  <div class="zh" lang="zh-Hans" id="zh"><h2>Capy 中文指南</h2><p>提交前检查带广告的 DeepSeek 免费线路。实测仅覆盖线路被拒绝的情况。先登录并完全退出 Capy 桌面版。要求 DeepSeek V4.1 Flash 1214、Max 和 Ultrafast。尚未验证符合条件的账号能否完成推理。</p><p>线路被拒绝是诊断结果。指定线路上的成功回答尚未验证。 <a href="../../zh/#capy-desktop-bridge">查看中文安装步骤 →</a></p></div>
+    <section><h2>Related projects</h2><p>Try <a href="../deepseek-web/">DeepSeek</a> for browser research or <a href="../openai-personal/">OpenAI Personal</a> for per-request model and reasoning choices with your own API key.</p><p lang="zh-Hans">用 <a href="../deepseek-web/">DeepSeek</a> 做网页检索，或通过 <a href="../openai-personal/">OpenAI Personal</a> 使用自己的 API 密钥，逐次选择模型与推理强度。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/capy-desktop-bridge">GitHub / Capy ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grok for Codex · Prototype a dashboard in Build mode</title>
+  <meta name="description" content="Use Build mode in a dedicated browser. Get the reply and a link to the original Grok conversation.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/grok-web/">
+  <meta property="og:title" content="Grok for Codex · Prototype a dashboard in Build mode">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/grok-web/">
+  <meta property="og:description" content="Use Build mode in a dedicated browser. Get the reply and a link to the original Grok conversation.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css?v=1.2.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Grok", "description": "Use Build mode in a dedicated browser. Get the reply and a link to the original Grok conversation.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/grok-web/", "codeRepository": "https://github.com/Uderwood-TZ/grok-web-bridge", "programmingLanguage": "Python"}</script>
+</head>
+<body>
+  <div class="bar"><nav class="wrap" aria-label="Project navigation">
+    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/grok-web-bridge">GitHub ↗</a>
+  </nav></div>
+  <main class="wrap guide">
+    <header><img class="project-icon" width="84" height="84" src="../../assets/grok-web-bridge.svg" alt=""><div><span>WINDOWS  /  WEB CHAT</span><h1>Grok</h1></div></header>
+    <div class="deck">@Grok</div>
+    <p>Use Build mode in a dedicated browser. Get the reply and a link to the original Grok conversation.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/grok-web-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>Prototype a dashboard in Build mode</h2><blockquote><b>@Grok</b> Sketch a two-panel dashboard for latency and error rate. Explain where to put the time range and retry count.</blockquote><p>Check the link to the original Grok conversation. Each request starts a separate conversation.</p>
+  <h2>Install on Windows</h2><p>Use Python 3.10+ and Codex with local plugin support. Use Chrome and a Grok account with Build access. The bridge verifies Build before sending and gives each request a new chat.</p>
+  <div class="command"><pre><code>git clone https://github.com/Uderwood-TZ/grok-web-bridge.git
+Set-Location grok-web-bridge
+codex plugin marketplace add .
+codex plugin add grok@grok-web-bridge</code></pre></div>
+  <p>From the cloned repository, run <code>python authorize.py start</code>. Complete sign-in in the dedicated window, then run <code>python authorize.py finish</code> to return the browser to the background.</p>
+  <p>Open a new conversation, choose <b>@Grok</b> and request <code>status</code>. Already using the <a href="../../#marketplace">shared marketplace</a>? Pick a single installation source for each plugin.</p>
+  <div class="zh" lang="zh-Hans" id="zh"><h2>Grok 中文指南</h2><p>在独立的浏览器里使用 Build 模式，取回回答和对应的 Grok 会话链接。需要 Chrome 和可用 Build 模式的 Grok 账号。每次请求都会开启新对话并核对模式。</p><p>每个请求都开启新会话。可通过结果中的链接回看原始对话。 <a href="../../zh/#grok-web-bridge">查看中文安装步骤 →</a></p></div>
+    <section><h2>Related projects</h2><p>Turn a prototype into a patch with <a href="../opencode/">OpenCode</a>, or ask <a href="../qianwen-desktop/">Qianwen</a> Go! to compare two local CSV files you select.</p><p lang="zh-Hans">用 <a href="../opencode/">OpenCode</a> 把原型落实到项目，或让 <a href="../qianwen-desktop/">Qianwen</a> Go! 比较指定的两份本地 CSV。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/grok-web-bridge">GitHub / Grok ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>

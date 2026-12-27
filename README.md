@@ -1,4 +1,4 @@
-[![Codex Bridges — nine open-source projects and ten Windows plugins](docs/assets/preview.png)](https://uderwood-tz.github.io/codex-bridges/)
+[![Codex Bridges — ten open-source projects and eleven Windows plugins](docs/assets/preview.png)](https://uderwood-tz.github.io/codex-bridges/)
 
 <div align="center">
 
@@ -6,11 +6,11 @@
 
 </div>
 
-Pick an AI tool you already use and call it from a Codex conversation on Windows. The [installation guide](https://uderwood-tz.github.io/codex-bridges/) gives you the PowerShell commands, sign-in steps and exact `@` mention for each project.
+Pick a tool you already use and call it from a Codex conversation on Windows. The [installation guide](https://uderwood-tz.github.io/codex-bridges/) gives you the PowerShell commands, sign-in steps and exact `@` mention for each project.
 
 ## Add the marketplace
 
-Register all ten choices in Codex for Windows with one PowerShell command. This only adds the catalog. Pick the plugins you want to install.
+Register all eleven choices in Codex for Windows with one PowerShell command. This only adds the catalog. Pick the plugins you want to install.
 
 ```powershell
 codex plugin marketplace add Uderwood-TZ/codex-bridges
@@ -38,6 +38,7 @@ Already using a standalone bridge? Keep your current installation. The [catalog]
 | [Qianwen](https://github.com/Uderwood-TZ/qianwen-desktop-bridge) | Desktop | `@千问快速` / `@千问Go!` | Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer. |
 | [Kimi](https://github.com/Uderwood-TZ/kimi-web-bridge) | Web | `@Kimi` | Send a draft for a fresh review with Standard reasoning. Save the reply as Markdown in its own folder. |
 | [Capy](https://github.com/Uderwood-TZ/capy-desktop-bridge) | Desktop | `@Capy` | Check the ad-supported DeepSeek route before sending. Live tests verified the rejection path only. |
+| [OriginPro 2027](https://github.com/Uderwood-TZ/origin-bridge) | Desktop | `@OriginPro 2027` | Plot two CSV or TSV columns in OriginPro. Save an editable OPJU project and a PNG preview. |
 
 ## Try a code review
 
@@ -46,7 +47,7 @@ If you have OpenCode configured, the example above installs its bridge. In a new
 > `@OpenCode` Review the retry path in this repository. What happens if a write succeeds but its acknowledgement times out?
 
 <details>
-<summary>Installation commands for all ten plugins</summary>
+<summary>Installation commands for all eleven plugins</summary>
 
 Run the marketplace command above once. Choose a row below and follow the linked project's setup guide.
 
@@ -62,10 +63,15 @@ Run the marketplace command above once. Choose a row below and follow the linked
 | [Qianwen Go!](https://github.com/Uderwood-TZ/qianwen-desktop-bridge#quick-start) | `codex plugin add qianwen-go@codex-bridges` |
 | [Kimi](https://github.com/Uderwood-TZ/kimi-web-bridge#quick-start) | `codex plugin add kimi@codex-bridges` |
 | [Capy](https://github.com/Uderwood-TZ/capy-desktop-bridge#quick-start) | `codex plugin add capy@codex-bridges` |
+| [OriginPro 2027](https://github.com/Uderwood-TZ/origin-bridge#quick-start) | `codex plugin add origin@codex-bridges` |
 
 For DeepSeek, Grok and Kimi, get the project's `authorize.py` and follow the sign-in steps. For OpenAI Personal, configure your own API key locally. Installing a plugin does not sign you in.
 
 </details>
+
+## Scientific computing
+
+Work through a [Laplace benchmark with LNN-PINN](https://uderwood-tz.github.io/codex-bridges/projects/lnn-pinn/) or [a coupled PDE example with PICS](https://uderwood-tz.github.io/codex-bridges/projects/pics/). To plot an exported two-column CSV, follow the [OriginPro guide](https://uderwood-tz.github.io/codex-bridges/projects/origin/). Both PDE projects can run independently of the plugins.
 
 ## What to expect
 
@@ -77,7 +83,7 @@ For DeepSeek, Grok and Kimi, get the project's `authorize.py` and follow the sig
 
 ## 中文
 
-在 Windows 的 PowerShell 里运行下方命令，就能把 10 个插件加入 Codex 的可选列表。再按需安装其中一个。
+在 Windows 的 PowerShell 里运行下方命令，就能把 11 个插件加入 Codex 的可选列表。再按需安装其中一个。
 
 ```powershell
 codex plugin marketplace add Uderwood-TZ/codex-bridges
@@ -85,6 +91,6 @@ codex plugin marketplace add Uderwood-TZ/codex-bridges
 
 例如，已配置 OpenCode 的用户可以运行 `codex plugin add opencode@codex-bridges`，再开一个对话，用 `@OpenCode` 查询状态。已有独立版的用户可以沿用原安装方式，避免重复安装。网页版的登录和 API 密钥配置请按各自的指南完成。
 
-[中文目录](https://uderwood-tz.github.io/codex-bridges/zh/)收录了 9 个独立开源项目，共 10 个 Codex 插件。选择桌面版、网页版、命令行或 API，点击安装指南即可复制相应的 PowerShell 命令。千问快速与千问 Go! 共用一个仓库，各有独立入口。
+[中文目录](https://uderwood-tz.github.io/codex-bridges/zh/)收录了 10 个独立开源项目，共 11 个 Codex 插件。选择桌面版、网页版、命令行或 API，点击安装指南即可复制相应的 PowerShell 命令。千问快速与千问 Go! 共用一个仓库，各有独立入口。
 
 The directory is independently maintained. Each linked project publishes its own code and release history. [MIT license](LICENSE)

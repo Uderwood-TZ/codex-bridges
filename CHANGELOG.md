@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.0
+
+### Plot scientific data from Codex
+
+- Added [Origin Bridge](https://github.com/Uderwood-TZ/origin-bridge) v1.1.0 to the shared marketplace. With the catalog registered, use `codex plugin add origin@codex-bridges`. The existing ten plugin sources keep their original release tags.
+- The directory now lists eleven plugins from ten repositories. Open any project title for a bilingual setup guide and an example. The shared install switch still leaves separate browser sign-in and API setup steps intact.
+- Added two research guides with paper links and scripts for [LNN-PINN](https://uderwood-tz.github.io/codex-bridges/projects/lnn-pinn/) and [PICS](https://uderwood-tz.github.io/codex-bridges/projects/pics/). Both are standalone PDE research projects. Use [OriginPro](https://uderwood-tz.github.io/codex-bridges/projects/origin/) to plot a two-column CSV after export.
+- Added dedicated project URLs to the sitemap and updated the [installation walkthrough](https://uderwood-tz.github.io/codex-bridges/zh/demo/) for eleven choices. The video shows the catalog and the CLI results. It does not install all plugins.
+
+### 中文更新
+
+加入 OriginPro 2027 绘图插件。现在共 10 个桥接仓库、11 个可选插件。点击项目标题即可查看独立指南。新增 LNN-PINN 和 PICS 算例复现入口，两个科研项目可独立运行。
+
 ## 1.1.0
 
 ### Shared marketplace for Windows

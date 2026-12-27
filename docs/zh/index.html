@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Codex Bridges · 10 个 Windows 版 Codex 开源插件</title>
-  <meta name="description" content="在 Codex 中调用 Gemini、OpenCode、DeepSeek、OpenAI、Antigravity、Grok、千问、Kimi 和 Capy。对比 9 个开源项目，复制安装命令。">
+  <title>Codex Bridges · 11 个 Windows 版 Codex 开源插件</title>
+  <meta name="description" content="在 Codex 中调用 Gemini、OpenCode、DeepSeek、OpenAI、Antigravity、Grok、千问、Kimi、Capy 和 OriginPro。对比 10 个开源项目，复制安装命令。">
   <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/zh/">
   <link rel="alternate" hreflang="en" href="https://uderwood-tz.github.io/codex-bridges/">
   <link rel="alternate" hreflang="zh-Hans" href="https://uderwood-tz.github.io/codex-bridges/zh/">
   <link rel="alternate" hreflang="x-default" href="https://uderwood-tz.github.io/codex-bridges/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Codex Bridges · 10 个 Windows 版 Codex 开源插件">
+  <meta property="og:title" content="Codex Bridges · 11 个 Windows 版 Codex 开源插件">
   <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/zh/">
-  <meta property="og:description" content="在 Codex 中调用 Gemini、OpenCode、DeepSeek、OpenAI、Antigravity、Grok、千问、Kimi 和 Capy。对比 9 个开源项目，复制安装命令。">
+  <meta property="og:description" content="在 Codex 中调用 Gemini、OpenCode、DeepSeek、OpenAI、Antigravity、Grok、千问、Kimi、Capy 和 OriginPro。对比 10 个开源项目，复制安装命令。">
   <meta property="og:image" content="https://uderwood-tz.github.io/codex-bridges/assets/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/mark.svg">
-  <link rel="stylesheet" href="../style.css?v=1.1.0">
-  <script defer src="../catalog.js?v=1.1.0"></script>
+  <link rel="stylesheet" href="../style.css?v=1.2.0">
+  <script defer src="../catalog.js?v=1.2.0"></script>
 </head>
 <body>
   <div class="bar">
@@ -34,15 +34,15 @@
       <div class="wrap">
         <img class="art" src="../assets/wave.svg" alt="">
         <div class="intro">
-          <h1>在 Codex 里<br><em>调用你的 AI 工具</em></h1>
-          <p>这里有 9 个开源项目、10 个 Windows 插件。选好工具，复制安装命令，就能在对话中用 <b>@</b> 调用。</p>
+          <h1>在 Codex 里<br><em>调用常用工具</em></h1>
+          <p>这里有 10 个开源项目、11 个 Windows 插件。选好工具，复制安装命令，就能在对话中用 <b>@</b> 调用。</p>
           <a class="play" href="demo/"><span aria-hidden="true">▶</span> 看 26 秒安装演示</a>
         </div>
       </div>
     </section>
     <section class="wrap catalog" aria-label="插件目录">
       <details class="market" id="marketplace">
-        <summary><strong>把 10 个插件加入 Codex</strong><span>先添加插件市场，再按需安装。</span></summary>
+        <summary><strong>把 11 个插件加入 Codex</strong><span>先添加插件市场，再按需安装。</span></summary>
         <div class="command"><pre><code>codex plugin marketplace add Uderwood-TZ/codex-bridges</code></pre><button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button></div>
         <div class="feedback" role="status" aria-live="polite"></div>
         <label hidden><input type="checkbox" id="use-market"> 我已添加合集，安装指南只显示后续命令</label>
@@ -56,7 +56,7 @@
       <article class="card" data-group="desktop" id="gemini-desktop-bridge">
         <header>
           <img src="../assets/gemini-desktop-bridge.svg" width="52" height="52" alt="">
-          <h2>Gemini Desktop</h2>
+          <h2><a class="project-name" href="../projects/gemini-desktop/#zh">Gemini Desktop</a></h2>
           <span class="kind">桌面版</span>
         </header>
         <p>在独立桌面与 Gemini 对话或提交长任务，之后按任务号取回结果。</p>
@@ -87,7 +87,7 @@ codex plugin add gemini-desktop-bridge@gemini-desktop-bridge</code></pre>
       <article class="card" data-group="cli" id="opencode-bridge">
         <header>
           <img src="../assets/opencode-bridge.svg" width="52" height="52" alt="">
-          <h2>OpenCode</h2>
+          <h2><a class="project-name" href="../projects/opencode/#zh">OpenCode</a></h2>
           <span class="kind">CLI</span>
         </header>
         <p>按任务选择模型和推理强度。每个 MCP 实例最多并行运行四项任务，也可以续接旧会话。</p>
@@ -118,7 +118,7 @@ codex plugin add opencode@opencode-bridge</code></pre>
       <article class="card" data-group="web" id="deepseek-web-bridge">
         <header>
           <img src="../assets/deepseek-web-bridge.svg" width="52" height="52" alt="">
-          <h2>DeepSeek</h2>
+          <h2><a class="project-name" href="../projects/deepseek-web/#zh">DeepSeek</a></h2>
           <span class="kind">网页版</span>
         </header>
         <p>默认开启深度思考和智能搜索。每次研究的回答和可用来源链接都会保存在任务目录。</p>
@@ -160,7 +160,7 @@ codex plugin add deepseek-web@deepseek-web-bridge</code></pre>
       <article class="card" data-group="api" id="openai-personal-bridge">
         <header>
           <img src="../assets/openai-personal-bridge.svg" width="52" height="52" alt="">
-          <h2>OpenAI Personal</h2>
+          <h2><a class="project-name" href="../projects/openai-personal/#zh">OpenAI Personal</a></h2>
           <span class="kind">API</span>
         </header>
         <p>通过自己的项目密钥调用 Responses API，按请求设置模型和推理强度。</p>
@@ -197,7 +197,7 @@ codex plugin add openai-personal@openai-personal-bridge</code></pre>
       <article class="card" data-group="cli" id="antigravity-bridge">
         <header>
           <img src="../assets/antigravity-bridge.svg" width="52" height="52" alt="">
-          <h2>Antigravity</h2>
+          <h2><a class="project-name" href="../projects/antigravity/#zh">Antigravity</a></h2>
           <span class="kind">CLI</span>
         </header>
         <p>让 Antigravity CLI 独立审查本地代码，在 plan 模式下排查错误并提出修改建议。</p>
@@ -228,7 +228,7 @@ codex plugin add antigravity@antigravity-bridge</code></pre>
       <article class="card" data-group="web" id="grok-web-bridge">
         <header>
           <img src="../assets/grok-web-bridge.svg" width="52" height="52" alt="">
-          <h2>Grok</h2>
+          <h2><a class="project-name" href="../projects/grok-web/#zh">Grok</a></h2>
           <span class="kind">网页版</span>
         </header>
         <p>在独立的浏览器里使用 Build 模式，取回回答和对应的 Grok 会话链接。</p>
@@ -270,7 +270,7 @@ codex plugin add grok@grok-web-bridge</code></pre>
       <article class="card" data-group="desktop" id="qianwen-desktop-bridge">
         <header>
           <img src="../assets/qianwen-desktop-bridge.svg" width="52" height="52" alt="">
-          <h2>千问 Qianwen</h2>
+          <h2><a class="project-name" href="../projects/qianwen-desktop/#zh">千问 Qianwen</a></h2>
           <span class="kind">桌面版</span>
         </header>
         <p>千问快速默认开启思考研究。千问 Go! 默认使用标准模式，在本地电脑执行任务。</p>
@@ -302,7 +302,7 @@ codex plugin add qianwen-go@qianwen-desktop-bridge</code></pre>
       <article class="card" data-group="web" id="kimi-web-bridge">
         <header>
           <img src="../assets/kimi-web-bridge.svg" width="52" height="52" alt="">
-          <h2>Kimi</h2>
+          <h2><a class="project-name" href="../projects/kimi-web/#zh">Kimi</a></h2>
           <span class="kind">网页版</span>
         </header>
         <p>自动选择常规模型并使用标准推理。每次审阅都开启新会话，回答保存为 Markdown。</p>
@@ -344,7 +344,7 @@ codex plugin add kimi@kimi-web-bridge</code></pre>
       <article class="card" data-group="desktop" id="capy-desktop-bridge">
         <header>
           <img src="../assets/capy-desktop-bridge.svg" width="52" height="52" alt="">
-          <h2>Capy</h2>
+          <h2><a class="project-name" href="../projects/capy-desktop/#zh">Capy</a></h2>
           <span class="kind">实验版</span>
         </header>
         <p>提交前检查带广告的 DeepSeek 免费线路。实测仅覆盖线路被拒绝的情况。</p>
@@ -374,7 +374,41 @@ codex plugin add capy@capy-desktop-bridge</code></pre>
           </div>
         </dialog>
       </article>
+      <article class="card" data-group="desktop" id="origin-bridge">
+        <header>
+          <img src="../assets/origin-bridge.svg" width="52" height="52" alt="">
+          <h2><a class="project-name" href="../projects/origin/#zh">OriginPro 2027</a></h2>
+          <span class="kind">桌面版</span>
+        </header>
+        <p>用 OriginPro 绘制 CSV 或 TSV 的两列数据，保存可编辑的 OPJU 工程和 PNG 图。</p>
+        <footer>
+          <a class="setup" href="https://github.com/Uderwood-TZ/origin-bridge#quick-start" data-for="origin-bridge" aria-label="安装 OriginPro 2027">安装指南 <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/Uderwood-TZ/origin-bridge" aria-label="OriginPro 2027 GitHub">GitHub <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+        </footer>
+        <dialog aria-labelledby="name-origin-bridge">
+          <div class="dialog-body">
+            <button class="close" type="button" aria-label="关闭">×</button>
+            <h2 id="name-origin-bridge">OriginPro 2027</h2>
+            <div class="requirements">Windows · Python 3.10+ · 支持本地插件的 Codex</div>
+            <p>需要已授权的 Windows 版 OriginPro 2027、可用的 COM 接口和 PowerShell 7。输出请用新文件名。</p>
+            <h3>在 PowerShell 中安装</h3>
+            <div class="command">
+              <pre><code>codex plugin marketplace add Uderwood-TZ/origin-bridge
+codex plugin add origin@origin-bridge</code></pre>
+              <button class="copy" type="button" aria-label="复制" title="复制"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="7" width="11" height="13" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+            </div>
+
+            <h3>检查连接</h3>
+            <p>新建 Codex 对话，选择 <code>@OriginPro 2027</code> 并调用 <code>status</code>。</p>
+            <div class="end"><a href="https://github.com/Uderwood-TZ/origin-bridge#quick-start">查看 GitHub 完整说明 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <span role="status" aria-live="polite"></span></div>
+          </div>
+        </dialog>
+      </article>
       </div>
+    </section>
+    <section class="wrap research">
+      <h2>研究项目与绘图</h2><p>复现偏微分方程算例，或用 OriginPro 绘制导出的两列数值。</p><p><a href="../projects/lnn-pinn/#zh">LNN-PINN</a> · <a href="../projects/pics/#zh">PICS</a> · <a href="../projects/origin/#zh">OriginPro 2027</a></p>
     </section>
   </main>
   <footer class="wrap foot">

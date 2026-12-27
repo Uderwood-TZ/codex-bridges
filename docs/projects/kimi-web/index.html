@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kimi for Codex · Get a second reading of a draft</title>
+  <meta name="description" content="Send a draft for a fresh review with Standard reasoning. Save the reply as Markdown in its own folder.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/kimi-web/">
+  <meta property="og:title" content="Kimi for Codex · Get a second reading of a draft">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/kimi-web/">
+  <meta property="og:description" content="Send a draft for a fresh review with Standard reasoning. Save the reply as Markdown in its own folder.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css?v=1.2.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Kimi", "description": "Send a draft for a fresh review with Standard reasoning. Save the reply as Markdown in its own folder.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/kimi-web/", "codeRepository": "https://github.com/Uderwood-TZ/kimi-web-bridge", "programmingLanguage": "Python"}</script>
+</head>
+<body>
+  <div class="bar"><nav class="wrap" aria-label="Project navigation">
+    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
+    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/kimi-web-bridge">GitHub ↗</a>
+  </nav></div>
+  <main class="wrap guide">
+    <header><img class="project-icon" width="84" height="84" src="../../assets/kimi-web-bridge.svg" alt=""><div><span>WINDOWS  /  WEB CHAT</span><h1>Kimi</h1></div></header>
+    <div class="deck">@Kimi</div>
+    <p>Send a draft for a fresh review with Standard reasoning. Save the reply as Markdown in its own folder.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/kimi-web-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>Get a second reading of a draft</h2><blockquote><b>@Kimi</b> Read the paragraph below. Identify the strongest claim and the one sentence that most needs a source.</blockquote><p>Review the Markdown reply saved for this request. The browser starts a fresh conversation for each review.</p>
+  <h2>Install on Windows</h2><p>Use Python 3.10+ and Codex with local plugin support. Use Chrome and a Kimi account. The bridge selects an available Auto, Fast or Flash model and checks the reasoning level.</p>
+  <div class="command"><pre><code>git clone https://github.com/Uderwood-TZ/kimi-web-bridge.git
+Set-Location kimi-web-bridge
+codex plugin marketplace add .
+codex plugin add kimi@kimi-web-bridge</code></pre></div>
+  <p>From the cloned repository, run <code>python authorize.py start</code>. Complete sign-in in the dedicated window, then run <code>python authorize.py finish</code> to return the browser to the background.</p>
+  <p>Open a new conversation, choose <b>@Kimi</b> and request <code>status</code>. Already using the <a href="../../#marketplace">shared marketplace</a>? Pick a single installation source for each plugin.</p>
+  <div class="zh" lang="zh-Hans" id="zh"><h2>Kimi 中文指南</h2><p>自动选择常规模型并使用标准推理。每次审阅都开启新会话，回答保存为 Markdown。需要 Chrome 和 Kimi 账号。插件会在可用的 Auto、Fast 或 Flash 中选择模型并核对推理档位。</p><p>每次审阅使用新对话，结果保存在该任务自己的 Markdown 文件里。 <a href="../../zh/#kimi-web-bridge">查看中文安装步骤 →</a></p></div>
+    <section><h2>Related projects</h2><p>Look up a cited source with <a href="../deepseek-web/">DeepSeek</a>, or use <a href="../gemini-desktop/">Gemini Desktop</a> Tasks for a longer comparison.</p><p lang="zh-Hans">用 <a href="../deepseek-web/">DeepSeek</a> 查找引用来源，或用 <a href="../gemini-desktop/">Gemini Desktop</a> 的任务模式做较长的对比研究。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/kimi-web-bridge">GitHub / Kimi ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>
