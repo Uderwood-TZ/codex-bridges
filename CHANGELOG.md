@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.1
+
+### Plugin directory update
+
+- OriginPro 2027 stays in the desktop category with its own guide. For a registered marketplace, install `origin@codex-bridges`. Users with a standalone installation can keep it.
+- Removed the two research articles from the catalog, its navigation and its sitemap. Their former addresses now forward readers to the standalone research site.
+- Preserved all eleven plugin IDs, pinned source tags, installation commands and runtime defaults. This release only updates the directory and documentation.
+
+### 中文更新
+
+合集仅展示插件。OriginPro 2027 继续作为桌面插件提供，原有科研内容移至独立网站，旧地址保留跳转。11 个插件的安装标识和运行版本保持不变。
+
 ## 1.2.0
 
 ### Plot scientific data from Codex

@@ -69,14 +69,11 @@ For DeepSeek, Grok and Kimi, get the project's `authorize.py` and follow the sig
 
 </details>
 
-## Scientific computing
-
-Work through a [Laplace benchmark with LNN-PINN](https://uderwood-tz.github.io/codex-bridges/projects/lnn-pinn/) or [a coupled PDE example with PICS](https://uderwood-tz.github.io/codex-bridges/projects/pics/). To plot an exported two-column CSV, follow the [OriginPro guide](https://uderwood-tz.github.io/codex-bridges/projects/origin/). Both PDE projects can run independently of the plugins.
-
 ## What to expect
 
 - The shared [manifest](.agents/plugins/marketplace.json) points to tagged releases in the original repositories. A new upstream version appears here when its reference is updated.
 - If you use plugin-specific Codex settings, match the ID of the installed plugin. The shared marketplace uses the suffix `@codex-bridges`. Standalone examples use the project’s own suffix.
+- [OriginPro 2027](https://uderwood-tz.github.io/codex-bridges/projects/origin/) is a desktop plugin for editable OPJU plots and PNG previews. It requires an existing licensed installation with COM automation.
 - The bridges require Windows, Python 3.10 or newer, and Codex with local plugin support. Each provider manages its own accounts, availability and usage limits.
 - The browser integrations use dedicated profiles. Sign in once in the temporary window, then run the finish command in the guide.
 - OpenAI Personal uses your project's API quota. Qianwen Go! defaults to the local computer. Capy remains experimental.

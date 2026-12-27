@@ -1,43 +1,13 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LNN-PINN · Liquid residual blocks for physics-informed neural networks</title>
-  <meta name="description" content="LNN-PINN changes how a network propagates hidden states while retaining a physics-only training objective. The paper examines field and derivative reconstruction across six forward PDE benchmarks.">
-  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/lnn-pinn/">
-  <meta property="og:title" content="LNN-PINN · Liquid residual blocks for physics-informed neural networks">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/lnn-pinn/">
-  <meta property="og:description" content="LNN-PINN changes how a network propagates hidden states while retaining a physics-only training objective. The paper examines field and derivative reconstruction across six forward PDE benchmarks.">
-  <link rel="icon" href="../../assets/mark.svg">
-  <link rel="stylesheet" href="../../style.css?v=1.2.0">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "LNN-PINN", "description": "LNN-PINN changes how a network propagates hidden states while retaining a physics-only training objective. The paper examines field and derivative reconstruction across six forward PDE benchmarks.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/lnn-pinn/", "codeRepository": "https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks", "programmingLanguage": "Python"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Neural PDE Lab</title>
+<link rel="canonical" href="https://uderwood-tz.github.io/neural-pde-lab/">
+<script>location.replace(location.hash === "#zh" ? "https://uderwood-tz.github.io/neural-pde-lab/zh/#lnn-pinn" : "https://uderwood-tz.github.io/neural-pde-lab/#lnn-pinn")</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://uderwood-tz.github.io/neural-pde-lab/#lnn-pinn"></noscript>
 </head>
-<body>
-  <div class="bar"><nav class="wrap" aria-label="Project navigation">
-    <a class="brand" href="../../"><img src="../../assets/mark.svg" width="34" height="34" alt="">Codex Bridges</a>
-    <a class="lang" href="#zh">中文</a><a class="repo" href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks">GitHub ↗</a>
-  </nav></div>
-  <main class="wrap guide">
-    <header><div class="sigil">∂</div><div><span>SCIENTIFIC COMPUTING  /  PDE</span><h1>LNN-PINN</h1></div></header>
-    <div class="deck">Liquid residual blocks for physics-informed neural networks</div>
-    <p>LNN-PINN changes how a network propagates hidden states while retaining a physics-only training objective. The paper examines field and derivative reconstruction across six forward PDE benchmarks.</p>
-    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
-    <h2>Compare a PINN and an LNN-PINN on a unit square</h2><p>Start with the 2D Laplace problem. The top and bottom edges have Dirichlet conditions and the side edges have Neumann conditions. Compare both methods on the same evaluation grid.</p><div class="facts"><div>Plain PINN<b>1.367 × 10⁻²</b></div><div>LNN-PINN<b>2.058 × 10⁻³</b></div><div>RMSE reduction<b>84.9%</b></div></div><p>Fixed-grid RMSE on the Laplace case, as reported in the paper. A single rerun can differ.</p>
-  <p><a href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks#results">See the reported results ↗</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/j.cpc.2026.110237">Read the paper in Computer Physics Communications ↗</a></p>
-  <h2>Run one case</h2>
-  <p>Start in a fresh Python environment with Git LFS installed. Follow the <a href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks#quick-start">project instructions</a> for platform-specific PyTorch builds.</p>
-  <div class="command"><pre><code>git lfs install
-git clone https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks.git
-cd LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks
-git lfs pull
-python -m pip install torch numpy matplotlib pillow pandas
-cd &quot;Laplace2D_UnitSquare_DirTopBot_NeuLeftRight/LNN-PINN/1e-3&quot;
-python LNN-PINN1e-3.py</code></pre></div>
-  <div class="zh" lang="zh-Hans" id="zh"><h2>中文复现指南</h2><p>LNN-PINN 在 PINN 中引入可训练的液态残差块。先看单位方形上的二维 Laplace 问题，上下边界取 Dirichlet 条件，左右边界取 Neumann 条件。固定评估网格后，比较两种方法的误差。</p><p>安装 Git LFS 后，在独立 Python 环境中运行上面的命令。训练前请确认脚本和数据文件已下载完整。也可以先<a href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks#results">查看论文配套结果</a>。</p></div>
-    <section><h2>Related projects</h2><p>For a different approach to localized errors, see the coupled-field benchmarks in <a href="../pics/">PICS</a>. Plot a two-column error trace in <a href="../origin/">OriginPro 2027</a> after exporting it as CSV.</p><p lang="zh-Hans"><a href="../pics/">PICS</a> 展示了另一种处理局部误差的方法。将误差记录导出为两列 CSV 后，可用 <a href="../origin/">OriginPro 2027</a> 绘制可编辑曲线。</p></section>
-    <footer><a href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks">GitHub / LNN-PINN ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
-  </main>
-</body>
+<body><a href="https://uderwood-tz.github.io/neural-pde-lab/#lnn-pinn">Neural PDE Lab →</a> · <a href="https://uderwood-tz.github.io/neural-pde-lab/zh/#lnn-pinn">中文页面 →</a></body>
 </html>
