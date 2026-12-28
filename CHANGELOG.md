@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.1
+
+### FreeLLMAPI 1.1.0
+
+- The marketplace now installs [FreeLLMAPI Bridge 1.1.0](https://github.com/Uderwood-TZ/freellmapi-bridge/releases/tag/v1.1.0). The other 11 plugin references are unchanged.
+- The [updated guide](https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/) explains the 13 managed candidates, how to see which are ready, and how the bridge handles maximum reasoning when a provider has its own default.
+- The English and Chinese directories now explain automatic switching after HTTP 429. A managed automatic request can reach both OVH and Kilo. Explicit model selections stay pinned by default.
+
+### 中文更新
+
+- 插件市场升级到 FreeLLMAPI Bridge 1.1.0，其他 11 个插件的版本不变。
+- 中英文目录与安装指南增加 13 条托管候选线路、最高推理档位、实时可用性和 429 限流切换说明。自动模式可能将同一个问题发往 OVH 和 Kilo。点名模型时默认不切换。
+
 ## 1.4.0
 
 ### FreeLLMAPI joins the API category

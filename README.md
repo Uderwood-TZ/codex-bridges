@@ -33,7 +33,7 @@ Already using a standalone bridge? Keep your current installation. The [catalog]
 | [OpenCode](https://github.com/Uderwood-TZ/opencode-bridge) | CLI | `@OpenCode` | Run up to four coding jobs per MCP instance. Choose a model and resume a saved session later. |
 | [DeepSeek](https://github.com/Uderwood-TZ/deepseek-web-bridge) | Web | `@DeepSeek` | Research a question with Deep Thinking and Smart Search on. Save the answer and available source links. |
 | [OpenAI Personal](https://github.com/Uderwood-TZ/openai-personal-bridge) | API | `@OpenAI Personal` | Use the Responses API with your project key. Set the model and reasoning effort for each call. |
-| [FreeLLMAPI](https://github.com/Uderwood-TZ/freellmapi-bridge) | API | `@FreeLLMAPI` | List gateway models and send a question through your OpenAI-compatible FreeLLMAPI endpoint. |
+| [FreeLLMAPI](https://github.com/Uderwood-TZ/freellmapi-bridge) | API | `@FreeLLMAPI` | Check live routes and ask at maximum reasoning. Managed auto mode switches models on HTTP 429. |
 | [Antigravity](https://github.com/Uderwood-TZ/antigravity-bridge) | CLI | `@Antigravity` | Get a second review of a local checkout through the Antigravity CLI. Use plan mode to investigate a bug. |
 | [Grok](https://github.com/Uderwood-TZ/grok-web-bridge) | Web | `@Grok` | Use Build mode in a dedicated browser. Get the reply and a link to the original Grok conversation. |
 | [Qianwen](https://github.com/Uderwood-TZ/qianwen-desktop-bridge) | Desktop | `@千问快速` / `@千问Go!` | Use Quick for research or Go! for longer tasks. Go! defaults to Standard on your local computer. |
@@ -93,7 +93,7 @@ codex plugin marketplace add Uderwood-TZ/codex-bridges
 
 [中文目录](https://uderwood-tz.github.io/codex-bridges/zh/)收录了 11 个独立开源项目，共 12 个 Codex 插件。选择桌面版、网页版、命令行或 API，点击安装指南即可复制相应的 PowerShell 命令。千问快速与千问 Go! 共用一个仓库，各有独立入口。
 
-[FreeLLMAPI 中文指南](https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/#zh)介绍了如何连接自己的网关。安装后，在新对话中选择 `@FreeLLMAPI`，用 `status` 和 `list_models` 检查连接及可用模型，再用 `ask` 提问。可在本机设置 `FREELLMAPI_DASHBOARD_TOKEN`，供插件查询模型能力并自动请求支持的最高推理档位。额度和费用以提供方为准。
+[FreeLLMAPI 中文指南](https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/#zh)介绍了托管网关的 13 条候选线路、最高档推理及限流自动切换。安装后，在新对话中选择 `@FreeLLMAPI`，用 `status` 和 `list_models` 检查连接及可用模型，再用 `ask` 提问。可在本机设置 `FREELLMAPI_DASHBOARD_TOKEN`，供插件查询模型能力并自动请求支持的最高推理档位。额度和费用以提供方为准。
 
 The directory is independently maintained. Each linked project publishes its own code and release history. [MIT license](LICENSE)
 
