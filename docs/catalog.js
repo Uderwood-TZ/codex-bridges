@@ -20,16 +20,21 @@ function initializeCatalog() {
 
   function showGroup(group) {
     let visible = 0;
+    let plugins = 0;
     for (const entry of entries) {
       entry.hidden = group !== "all" && entry.dataset.group !== group;
-      if (!entry.hidden) visible++;
+      if (!entry.hidden) {
+        visible++;
+        plugins += Number(entry.dataset.pluginCount || 1);
+      }
     }
     for (const button of buttons) {
       button.setAttribute("aria-pressed", String(button.dataset.filter === group));
     }
     document.querySelector(".count").textContent = chinese
-      ? visible + " 个项目"
-      : visible + (visible === 1 ? " project" : " projects");
+      ? visible + " 个项目 · " + plugins + " 个插件"
+      : visible + (visible === 1 ? " project" : " projects") +
+        " · " + plugins + (plugins === 1 ? " plugin" : " plugins");
   }
 
   for (const button of buttons) {

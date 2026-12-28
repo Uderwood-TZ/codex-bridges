@@ -61,6 +61,20 @@
       "category": "Developer Tools"
     },
     {
+      "name": "freellmapi",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Uderwood-TZ/freellmapi-bridge.git",
+        "path": "./plugins/freellmapi",
+        "ref": "v1.0.0"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
       "name": "antigravity",
       "source": {
         "source": "git-subdir",

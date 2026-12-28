@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreeLLMAPI for Codex · Choose a model from your gateway</title>
+  <meta name="description" content="Connect Codex to an OpenAI-compatible FreeLLMAPI gateway. Check the connection, list available models and ask a question from Windows.">
+  <link rel="canonical" href="https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/">
+  <meta property="og:title" content="FreeLLMAPI for Codex · Choose a model from your gateway">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/">
+  <meta property="og:description" content="Connect Codex to an OpenAI-compatible FreeLLMAPI gateway. Check the connection, list available models and ask a question from Windows.">
+  <meta property="og:image" content="https://uderwood-tz.github.io/codex-bridges/assets/preview.png?v=1.4.0">
+  <link rel="icon" href="../../assets/mark.svg?v=1.4.0">
+  <link rel="stylesheet" href="../../style.css?v=1.4.0">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "FreeLLMAPI", "description": "Connect Codex to an OpenAI-compatible FreeLLMAPI gateway. Check the connection, list available models and ask a question from Windows.", "url": "https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/", "codeRepository": "https://github.com/Uderwood-TZ/freellmapi-bridge", "programmingLanguage": "Python"}</script>
+  <script defer src="../../catalog.js?v=1.4.0"></script>
+</head>
+<body>
+ <header class="header light">
+  <nav aria-label="Main">
+   <a class="brand" href="../../"><img src="../../assets/mark.svg?v=1.4.0" width="37" height="37" alt="">Codex Bridges</a>
+   <div class="navlist" id="menu">
+    <a href="../../#catalog">Plugins</a>
+    <a href="../../#how">How it works</a>
+    <a href="../../zh/demo/">Demo</a>
+    <a href="https://github.com/Uderwood-TZ/codex-bridges/releases">Releases</a>
+    <a class="small-only" href="../../#marketplace">Add marketplace</a>
+    <a class="small-only" href="https://github.com/Uderwood-TZ/freellmapi-bridge">GitHub ↗</a>
+   </div>
+   <div class="utility">
+    <a href="https://github.com/Uderwood-TZ/freellmapi-bridge" class="gh" aria-label="GitHub"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.24.79-.55v-2.13c-3.22.7-3.9-1.35-3.9-1.35-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.19 1.78 1.19 1.04 1.77 2.72 1.26 3.38.97.11-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.74 0-1.26.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.2A11.05 11.05 0 0 1 12 6.28c.99 0 1.97.13 2.9.39 2.22-1.51 3.19-1.2 3.19-1.2.64 1.6.24 2.78.12 3.07.75.81 1.19 1.85 1.19 3.11 0 4.46-2.71 5.45-5.3 5.74.42.36.79 1.07.79 2.16v3.1c0 .31.21.66.8.55A11.6 11.6 0 0 0 12 .6z"/></svg></a>
+    <a class="lang" href="#zh" hreflang="zh-Hans">中文</a>
+    <a class="navbutton" href="../../#marketplace">Add marketplace</a>
+    <button class="hamb" type="button" aria-label="Toggle menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+   </div>
+  </nav>
+ </header>
+  <main class="wrap guide">
+    <header><img class="project-icon" width="84" height="84" src="../../assets/freellmapi-bridge.svg?v=1.4.0" alt=""><div><span>WINDOWS  /  API</span><h1>FreeLLMAPI</h1></div></header>
+    <div class="deck">@FreeLLMAPI</div>
+    <p>Connect Codex to an OpenAI-compatible FreeLLMAPI gateway. Check the connection, list available models and ask a question from Windows.</p>
+    <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/freellmapi-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
+    <h2>See what the gateway offers</h2>
+    <blockquote><b>@FreeLLMAPI</b> Run status and list_models. Show the available model IDs and wait for me to pick one.</blockquote>
+    <p>Once you have picked an ID, use <code>ask</code> to send a question. The models, limits and costs depend on your gateway and its providers.</p>
+    <h2>Install on Windows</h2>
+    <p>Use Python 3.10 or later and Codex with local plugin support. Configure a <a href="https://github.com/tashfeenahmed/freellmapi">FreeLLMAPI gateway</a> with your own providers. The plugin ships without provider keys.</p>
+    <p>If you already added the <a href="../../#marketplace">Codex Bridges marketplace</a>, install the plugin in PowerShell.</p>
+    <div class="command"><pre><code>codex plugin add freellmapi@codex-bridges</code></pre></div>
+    <p>For a standalone installation, use these commands instead. Pick one installation source.</p>
+    <div class="command"><pre><code>codex plugin marketplace add Uderwood-TZ/freellmapi-bridge
+codex plugin add freellmapi@freellmapi-bridge</code></pre></div>
+    <h2>Connect the gateway</h2>
+    <p>By default the bridge connects to <code>http://127.0.0.1:3001/v1</code>. Set <code>FREELLMAPI_BASE_URL</code> for a trusted HTTPS gateway. Set the gateway’s unified key locally in <code>FREELLMAPI_API_KEY</code>. Keep keys out of chats and repositories.</p>
+    <p>To let the bridge request the highest supported reasoning level automatically, set the optional <code>FREELLMAPI_DASHBOARD_TOKEN</code> locally. The bridge needs model capability data from <code>/api/fallback</code> to select that level.</p>
+    <p>Open a new Codex chat and try the example above. Only send prompts you are comfortable sharing with the gateway and the selected provider.</p>
+    <div class="zh" lang="zh-Hans" id="zh">
+      <h2>FreeLLMAPI 中文指南</h2>
+      <blockquote><b>@FreeLLMAPI</b> 先调用 status 和 list_models，列出当前可用的模型 ID，等我选好模型再发送问题。</blockquote>
+      <p>准备好 Windows、Python 3.10 或更新版本，以及支持本地插件的 Codex。按 <a href="https://github.com/tashfeenahmed/freellmapi">FreeLLMAPI 的说明</a>配置网关和模型提供方。插件不附带提供方密钥。</p>
+      <p>已添加 Codex Bridges 插件市场时，运行 <code>codex plugin add freellmapi@codex-bridges</code>。也可以打开<a href="../../zh/#freellmapi-bridge">中文目录里的安装指南</a>复制独立安装命令。两种安装方式任选一种。</p>
+      <p>默认地址为 <code>http://127.0.0.1:3001/v1</code>。如使用可信的 HTTPS 网关，可设置 <code>FREELLMAPI_BASE_URL</code>。在本机将网关的统一密钥设为 <code>FREELLMAPI_API_KEY</code>，请勿把密钥写进对话或仓库。</p>
+      <p>可选的 <code>FREELLMAPI_DASHBOARD_TOKEN</code> 允许插件查询 <code>/api/fallback</code>。只有取得模型能力信息，插件才能自动请求该模型支持的最高推理档位。</p>
+      <p>新建对话，用上面的示例检查配置并查看模型。选择模型后，通过 <code>ask</code> 把问题发送给网关和对应的模型提供方。可用模型、额度和费用取决于网关与提供方。</p>
+    </div>
+    <section><h2>Related projects</h2><p>To use an OpenAI project key directly with the Responses API, see <a href="../openai-personal/">OpenAI Personal</a>.</p><p lang="zh-Hans">如需用自己的 OpenAI 项目密钥直接调用 Responses API，可查看 <a href="../openai-personal/#zh">OpenAI Personal</a>。</p></section>
+    <footer><a href="https://github.com/Uderwood-TZ/freellmapi-bridge">GitHub / FreeLLMAPI ↗</a> · <a href="../../#marketplace">Codex marketplace</a> · <a href="../../zh/demo/">26 秒演示</a></footer>
+  </main>
+</body>
+</html>

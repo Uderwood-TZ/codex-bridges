@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.0
+
+### FreeLLMAPI joins the API category
+
+- **Install one new plugin.** The [marketplace](https://uderwood-tz.github.io/codex-bridges/#marketplace) now includes `freellmapi` from [freellmapi-bridge v1.0.0](https://github.com/Uderwood-TZ/freellmapi-bridge/tree/v1.0.0/plugins/freellmapi). Windows users who have added Codex Bridges can run `codex plugin add freellmapi@codex-bridges`. All 11 existing IDs and source versions stay unchanged.
+- **Check the gateway before sending a prompt.** The [FreeLLMAPI guide](https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/) shows how to check `status`, view `list_models` and send a question with `ask`. Providers determine availability, limits and costs.
+- **Configure your own access.** The gateway defaults to `http://127.0.0.1:3001/v1`. Use `FREELLMAPI_BASE_URL` for a trusted HTTPS endpoint and set the unified key locally in `FREELLMAPI_API_KEY`. No provider credentials are included. The optional `FREELLMAPI_DASHBOARD_TOKEN` lets the bridge query `/api/fallback` for the model capabilities needed to request the highest supported reasoning level automatically.
+- **Find the right installation command.** Both homepages now list 12 plugins across 11 projects. Filtering by API shows FreeLLMAPI and OpenAI Personal. The counter shows projects and plugins separately, so the two Qianwen entries are counted correctly. The new bilingual guide is in the sitemap and linked from OpenAI Personal.
+
+### 新增 FreeLLMAPI 插件
+
+- **安装入口。** 插件市场新增 [freellmapi-bridge v1.0.0](https://github.com/Uderwood-TZ/freellmapi-bridge/tree/v1.0.0/plugins/freellmapi)。已添加合集的用户可运行 `codex plugin add freellmapi@codex-bridges`。原有 11 个插件的 ID 和锁定版本均未变动。
+- **使用方法。** 在新对话中选择 `@FreeLLMAPI`，先通过 `status` 和 `list_models` 检查网关与模型列表，再用 `ask` 提问。模型可用性、额度和费用取决于网关和提供方。
+- **连接设置。** [中文指南](https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/#zh)说明了默认本机地址、可信 HTTPS 网关地址 `FREELLMAPI_BASE_URL` 和网关统一密钥 `FREELLMAPI_API_KEY`。可选的 `FREELLMAPI_DASHBOARD_TOKEN` 用于查询 `/api/fallback`。取得模型能力信息后，插件才能自动请求该模型支持的最高推理档位。插件不附带提供方密钥。
+- **查找插件。** 中英文首页共收录 11 个项目、12 个插件。API 筛选项包含 FreeLLMAPI 和 OpenAI Personal。筛选结果分别显示项目数与插件数，千问的两个入口分别计数。新增的双语详情页已加入站点地图，并与 OpenAI Personal 互相链接。
+
 ## 1.3.0
 
 ### A new home for 11 Windows plugins
