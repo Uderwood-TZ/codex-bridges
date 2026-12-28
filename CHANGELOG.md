@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.5.0
+
+### FreeLLMAPI discovers live models
+
+- Updated the marketplace to [FreeLLMAPI Bridge 1.2.1](https://github.com/Uderwood-TZ/freellmapi-bridge/releases/tag/v1.2.1). Includes the fix for closing rejected HTTP responses during failover. All other plugin versions remain unchanged.
+- Replaced fixed model counts with instructions for checking current availability, inspecting previous outcomes and registering newly discovered models. See the [English and Chinese guide](https://uderwood-tz.github.io/codex-bridges/projects/freellmapi/).
+- Documented when a model needs an explicit selection and how maximum reasoning and rate-limit failover interact.
+
+### 中文更新
+
+- FreeLLMAPI 升级到 1.2.1，其他插件版本保持不变。中英文目录和指南更新了实时模型发现、免费条件与新线路登记说明。
+- 用户可以查看自动可选和仅可点名的模型，区分当前可见与近期调用结果。默认仍请求网关可用的最高推理档。
+
 ## 1.4.1
 
 ### FreeLLMAPI 1.1.0

@@ -43,8 +43,9 @@
     <div class="actions"><a class="primary" href="https://github.com/Uderwood-TZ/freellmapi-bridge#quick-start">Open the project ↗</a><a href="#zh">中文指南 ↓</a></div>
     <h2>See what the gateway offers</h2>
     <blockquote><b>@FreeLLMAPI</b> Run status and list_models. Show the available model IDs and wait for me to pick one.</blockquote>
-    <p>With <a href="https://github.com/Uderwood-TZ/freellmapi-bridge#managed-gateway">managed mode</a>, <code>status</code> checks which of 13 candidates are ready. They include GPT-OSS, Qwen, DeepSeek, Nemotron and Gemma. Availability depends on the live catalog and quotas. Use <code>list_models</code> to inspect effort settings.</p>
-    <p>Leave the model and effort blank for automatic selection and maximum reasoning. Qwen3.8 uses its native <code>xhigh</code> default. Other profiles use dashboard metadata or request <code>high</code>. A request cannot verify the provider’s internal effort.</p>
+    <p>The <a href="https://github.com/Uderwood-TZ/freellmapi-bridge#managed-gateway">managed gateway</a> checks OVH, Kilo and AI Horde when you inspect models or ask a question. Run <code>status</code> to see current counts and <code>list_models</code> for exact IDs, recent outcomes and reasoning controls. A catalog entry does not guarantee a successful response.</p>
+    <p>Run <code>sync_models</code> to register missing free routes locally. Managed auto questions also check for additions. Community workers, free router aliases and models without adjustable reasoning require an explicit selection. AI Horde workers can read the questions you send them.</p>
+    <p>Automatic mode requests maximum reasoning. Compare the provider ceiling with the highest setting the gateway can forward. Qwen3.8 uses its native <code>xhigh</code> default. A provider controls its actual computation.</p>
     <p>After HTTP 429, managed auto mode checks the catalog again and tries up to four distinct models in total. A question may reach both OVH and Kilo. Specify a model or set <code>allow_fallback=false</code> to avoid switching. External gateways keep switching off by default and may charge for usage.</p>
     <h2>Install on Windows</h2>
     <p>Use Python 3.10 or later and Codex with local plugin support. Configure a <a href="https://github.com/tashfeenahmed/freellmapi">FreeLLMAPI gateway</a> with your own providers. The plugin ships without provider keys.</p>
@@ -64,8 +65,9 @@ codex plugin add freellmapi@freellmapi-bridge</code></pre></div>
       <p>已添加 Codex Bridges 插件市场时，运行 <code>codex plugin add freellmapi@codex-bridges</code>。也可以打开<a href="../../zh/#freellmapi-bridge">中文目录里的安装指南</a>复制独立安装命令。两种安装方式任选一种。</p>
       <p>默认地址为 <code>http://127.0.0.1:3001/v1</code>。如使用可信的 HTTPS 网关，可设置 <code>FREELLMAPI_BASE_URL</code>。在本机将网关的统一密钥设为 <code>FREELLMAPI_API_KEY</code>，请勿把密钥写进对话或仓库。</p>
       <p>可选的 <code>FREELLMAPI_DASHBOARD_TOKEN</code> 允许插件查询 <code>/api/fallback</code>。只有取得模型能力信息，插件才能自动请求该模型支持的最高推理档位。</p>
-      <p>新建对话，选择 <code>@FreeLLMAPI</code>。<a href="https://github.com/Uderwood-TZ/freellmapi-bridge#managed-gateway">托管模式</a>有 13 条候选线路，涵盖 GPT-OSS、Qwen、DeepSeek、Nemotron 和 Gemma。用 <code>status</code> 查实时可用数量，用 <code>list_models</code> 查看各模型的档位。</p>
-      <p>不指定模型和档位时，默认按最高档提问。Qwen3.8 使用原生 <code>xhigh</code>，其余线路按模型元数据或网关最高档 <code>high</code> 请求。实际计算量由服务商决定。</p>
+      <p>在新对话选择 <code>@FreeLLMAPI</code>。<a href="https://github.com/Uderwood-TZ/freellmapi-bridge#managed-gateway">托管网关</a>会在查询和提问时读取 OVH、Kilo 和 AI Horde 的目录。用 <code>status</code> 查当前数量，用 <code>list_models</code> 看完整 ID、最近调用结果和推理档位。出现在目录里不代表一定能答题。</p>
+      <p>用 <code>sync_models</code> 补登记免费线路。自动提问时也会检查新增项。社区节点、自由路由别名及不能调档的模型只在点名时使用。AI Horde 的第三方工作节点可以看到发给它的问题。</p>
+      <p>默认选择网关支持的最高推理档。Qwen3.8 使用原生 <code>xhigh</code>。插件会区分服务商标注的最高档和网关实际能传的参数，实际计算量由服务商决定。</p>
       <p>托管自动模式遇到 429 会重查目录，最多尝试 4 个不同模型，同一问题可能发往 OVH 和 Kilo。点名模型或设置 <code>allow_fallback=false</code> 可以固定线路。外部网关默认不切换，费用取决于提供方。</p>
     </div>
     <section><h2>Related projects</h2><p>To use an OpenAI project key directly with the Responses API, see <a href="../openai-personal/">OpenAI Personal</a>.</p><p lang="zh-Hans">如需用自己的 OpenAI 项目密钥直接调用 Responses API，可查看 <a href="../openai-personal/#zh">OpenAI Personal</a>。</p></section>
